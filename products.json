@@ -1050,6 +1050,136 @@
       "fileSize": "45 KB"
     },
     {
+      "slug": "maze-puzzles-100",
+      "title": "100 Mazes for Adults",
+      "subtitle": "A 53-page printable maze book — 30 easy, 40 medium and 30 hard mazes, each with exactly one route from start to finish, every one re-solved from the printed PDF, with full solutions.",
+      "price": 5,
+      "category": "printables",
+      "format": "Printable PDF",
+      "formatLong": "Printable PDF (.pdf) — 53 pages, US Letter",
+      "bytes": 725938,
+      "cover": "covers/maze-puzzles-100.svg",
+      "coverAlt": "100 Mazes for Adults cover — printable PDF, 53 pages, $5",
+      "accent": "#3f6a4f",
+      "accentSoft": "#e3f0e2",
+      "facts": [
+        "100 mazes",
+        "53 pages",
+        "Re-solved from the PDF",
+        "Full solutions"
+      ],
+      "description": [
+        "A clean, screen-free maze book you can print and enjoy at your own pace. 100 mazes — 30 easy warm-ups on 10×10 to 12×12 grids, 40 medium on 14×14 to 17×17 and 30 hard on 18×18 to 20×20 — sit four to a page on US Letter, with a short how-to-play page, a worked sample and full solutions to all 100.",
+        "Each maze is a perfect maze with exactly one route from S to E. After the PDF was built, an independent verifier rebuilt all 100 mazes from the printed vector lines and solved every one by breadth-first search: all 100 routes matched the printed solutions, with no duplicate mazes. Deep teal on warm cream, ink-conscious vector pages — made to be printed and solved with a pencil, not interactive."
+      ],
+      "bestFor": "Adults who want a screen-free puzzle break, and teachers, tutors or activity coordinators looking for a ready-made set of 100 checked mazes with answers.",
+      "includes": [
+        "100 mazes — 30 easy (10×10 to 12×12 grids), 40 medium (14×14 to 17×17) and 30 hard (18×18 to 20×20), clearly labelled and grouped",
+        "Every maze is a perfect maze with exactly one route from S to E — checked by an independent solver rebuilt from the printed PDF lines",
+        "Start and finish marked with a teal S circle and an amber E circle in every maze",
+        "Deep teal on warm cream with a light panel behind each maze and thin, ink-conscious vector walls",
+        "How to play in four short steps, a solved sample maze and a difficulty guide with grid-size ranges",
+        "Full solutions for all 100 mazes, four per page, each showing the same walls with one teal route drawn from S to E",
+        "US Letter (8.5 × 11 in), 53 pages, embedded fonts; printable and not interactive"
+      ],
+      "deliverables": [
+        "../products-v2/maze-puzzles-100/maze-puzzles-100.pdf"
+      ],
+      "contentsLabel": "What's inside",
+      "contents": [
+        {
+          "name": "Cover",
+          "detail": "Page 1 — title page with the puzzle mix at a glance."
+        },
+        {
+          "name": "How to play",
+          "detail": "Page 2 — four short steps, a solved sample maze, the difficulty guide and where answers start."
+        },
+        {
+          "name": "Easy · 1–30",
+          "detail": "Pages 3–10 — mazes 1–30 on 10×10 to 12×12 grids."
+        },
+        {
+          "name": "Medium · 31–70",
+          "detail": "Pages 11–20 — mazes 31–70 on 14×14 to 17×17 grids, four per page."
+        },
+        {
+          "name": "Hard · 71–100",
+          "detail": "Pages 21–28 — mazes 71–100 on 18×18 to 20×20 grids, four per page."
+        },
+        {
+          "name": "Solutions",
+          "detail": "Pages 29–53 — routes for all 100 mazes, four per page, in the same order as the puzzles."
+        }
+      ],
+      "fileSize": "709 KB"
+    },
+    {
+      "slug": "word-search-puzzles-100",
+      "title": "100 Word Search Puzzles",
+      "subtitle": "A 53-page printable word search book — 100 themed puzzles across 12 themes, 1,100 words each checked to appear exactly once, with full solutions.",
+      "price": 5,
+      "category": "printables",
+      "format": "Printable PDF",
+      "formatLong": "Printable PDF (.pdf) — 53 pages, US Letter",
+      "bytes": 670319,
+      "cover": "covers/word-search-puzzles-100.svg",
+      "coverAlt": "100 Word Search Puzzles cover — printable PDF, 53 pages, $5",
+      "accent": "#3b3a94",
+      "accentSoft": "#e6e5f8",
+      "facts": [
+        "100 puzzles",
+        "53 pages",
+        "1,100 words checked",
+        "12 themes"
+      ],
+      "description": [
+        "A calm, screen-free word search book you can print and enjoy at your own pace. 100 themed puzzles — 30 easy warm-ups on 12×12 grids with 10 words, 40 medium on 13×13 with 11 words and 30 hard on 14×14 with 12 words — cover 12 themes and 1,100 words, four grids to a page on US Letter with a short how-to-play page and a worked sample.",
+        "After the PDF was built, an independent verifier parsed all 100 printed grids and word banks and scanned every direction for each word: all 1,100 words were found exactly once, at their intended placement, and no duplicate grids or word sets were found. Alphabetical word banks, indigo and amber on cream, and full solutions to all 100 puzzles."
+      ],
+      "bestFor": "Adults and older kids who enjoy a calm pencil puzzle, and teachers or activity coordinators who want a themed set of 100 ready-to-print word searches with answers.",
+      "includes": [
+        "100 puzzles across 12 themes — Animals, Christmas, Farm, Food, Music, Nature, Ocean, School, Space, Sports, Travel and Weather",
+        "30 easy (12×12, 10 words, across and down only), 40 medium (13×13, 11 words, plus two forward diagonals) and 30 hard (14×14, 12 words, all eight directions including backwards)",
+        "1,100 words, each checked against the printed grid to appear exactly once in an allowed direction",
+        "Alphabetical word bank printed in three columns under every grid, so you can cross words off as you find them",
+        "Calm indigo and amber palette with ink-conscious vector pages and embedded fonts",
+        "How to play in four short steps with a solved sample grid and a difficulty guide",
+        "Full solutions for all 100 puzzles, four per page, each showing the same grid with every word highlighted in amber"
+      ],
+      "deliverables": [
+        "../products-v2/word-search-puzzles-100/word-search-puzzles-100.pdf"
+      ],
+      "contentsLabel": "What's inside",
+      "contents": [
+        {
+          "name": "Cover",
+          "detail": "Page 1 — title page with the puzzle mix at a glance."
+        },
+        {
+          "name": "How to play",
+          "detail": "Page 2 — four short steps, a solved sample grid, the difficulty guide and where answers start."
+        },
+        {
+          "name": "Easy · 1–30",
+          "detail": "Pages 3–10 — 30 puzzles on 12×12 grids with 10 words, across and down only."
+        },
+        {
+          "name": "Medium · 31–70",
+          "detail": "Pages 11–20 — 40 puzzles on 13×13 grids with 11 words, plus two forward diagonals."
+        },
+        {
+          "name": "Hard · 71–100",
+          "detail": "Pages 21–28 — 30 puzzles on 14×14 grids with 12 words, all eight directions."
+        },
+        {
+          "name": "Solutions",
+          "detail": "Pages 29–53 — answers for all 100 puzzles, four per page, with every word highlighted in amber."
+        }
+      ],
+      "fileSize": "655 KB"
+    },
+    {
       "slug": "everything-bundle",
       "title": "Everything Bundle",
       "subtitle": "All seven Solo Desk Kit products — every tracker, vault, planner and icon pack — for $29.",
