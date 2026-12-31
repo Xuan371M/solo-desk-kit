@@ -1,0 +1,585 @@
+{
+  "store": {
+    "name": "Solo Desk Kit",
+    "tagline": "Digital tools for the one-person business",
+    "currency": "USD",
+    "currencySymbol": "$",
+    "priceNote": "One-time payment · USD"
+  },
+  "categories": [
+    {
+      "id": "spreadsheets",
+      "label": "Spreadsheets"
+    },
+    {
+      "id": "printables",
+      "label": "Printables"
+    },
+    {
+      "id": "obsidian",
+      "label": "Obsidian"
+    },
+    {
+      "id": "icons",
+      "label": "Icons"
+    },
+    {
+      "id": "bundle",
+      "label": "Bundle"
+    }
+  ],
+  "products": [
+    {
+      "slug": "freelance-income-tax-tracker",
+      "title": "Freelance Income & Tax Tracker",
+      "subtitle": "Income, invoices, expenses and quarterly tax set-aside in one Excel workbook.",
+      "price": 12,
+      "category": "spreadsheets",
+      "format": "Excel workbook",
+      "formatLong": "Excel workbook (.xlsx)",
+      "bytes": 50397,
+      "cover": "covers/freelance-income-tax-tracker.svg",
+      "coverAlt": "Freelance Income & Tax Tracker cover — Excel workbook, $12",
+      "accent": "#0f766e",
+      "accentSoft": "#e2f3ef",
+      "facts": [
+        "7 sheets",
+        "1,033 live formulas",
+        "1,000 income rows",
+        "2 charts"
+      ],
+      "description": [
+        "Freelance income arrives in lumps, and tax bills do not wait. This workbook keeps the whole year in view: what you have been paid, what clients still owe you, which costs are deductible, and how much to set aside for each quarter's estimated tax.",
+        "Add rows to the Income, Invoices and Expenses sheets and the Dashboard recalculates. The Quarterly Tax Set-aside sheet applies your chosen rate to each quarter's taxable profit and shows whether you are funded or still saving. Example data is included so you can see how every formula behaves before you swap in your own numbers."
+      ],
+      "bestFor": "Freelancers, contractors and solo consultants who invoice clients and pay their own estimated taxes.",
+      "includes": [
+        "Dashboard with income, expenses, net profit, margin, invoice status and tax progress at a glance",
+        "Income sheet with 1,000 formula-ready rows: date, client, invoice #, category, method, amount and notes",
+        "Invoices sheet where balance, days late and status calculate themselves from today's date",
+        "Expenses sheet with deductible and receipt flags, so only deductible costs reach the tax plan",
+        "Quarterly Tax Set-aside sheet with Q1–Q4 targets, amounts saved and still-to-save gaps",
+        "Reporting-year selector that refreshes the Dashboard, charts and quarterly targets",
+        "Instructions sheet, dropdown lists, data validation and print-ready layouts"
+      ],
+      "deliverables": [
+        "../catalog/freelance-income-tax-tracker.xlsx"
+      ],
+      "contentsLabel": "The sheets",
+      "contents": [
+        {
+          "name": "Dashboard",
+          "detail": "Year-at-a-glance figures, a month-by-month cash flow table and two charts. Change the reporting year and it all refreshes."
+        },
+        {
+          "name": "Income",
+          "detail": "One row per payment received: date, client, invoice #, income category, payment method, amount and notes."
+        },
+        {
+          "name": "Invoices",
+          "detail": "Every invoice with amount, paid to date, balance, days late and status, refreshed from today's date."
+        },
+        {
+          "name": "Expenses",
+          "detail": "Every business cost with deductible? and receipt? flags, so the tax plan counts only what qualifies."
+        },
+        {
+          "name": "Quarterly Tax Set-aside",
+          "detail": "Q1–Q4 income, deductible expenses, taxable profit, set-aside target, saved so far and still to save."
+        },
+        {
+          "name": "Instructions",
+          "detail": "How to set your reporting year and set-aside rate, and how to add data without breaking a formula."
+        },
+        {
+          "name": "Lists",
+          "detail": "The hidden sheet behind the dropdowns. Edit the categories, payment methods and options to fit your business."
+        }
+      ],
+      "fileSize": "49 KB"
+    },
+    {
+      "slug": "home-inventory-tracker",
+      "title": "Home Inventory & Warranty Tracker",
+      "subtitle": "A room-by-room record of what you own, what it is worth and which warranties expire next.",
+      "price": 9,
+      "category": "spreadsheets",
+      "format": "Excel workbook",
+      "formatLong": "Excel workbook (.xlsx)",
+      "bytes": 41702,
+      "cover": "covers/home-inventory-tracker.svg",
+      "coverAlt": "Home Inventory & Warranty Tracker cover — Excel workbook, $9",
+      "accent": "#9a3412",
+      "accentSoft": "#fcece1",
+      "facts": [
+        "5 sheets",
+        "500 item rows",
+        "Warranty alerts",
+        "2 charts"
+      ],
+      "description": [
+        "Most people only think about a home inventory after a break-in, a flood or a claim. This workbook makes building one painless: list each item once, and it works out what the item is worth now, when its warranty ends and whether it is still covered.",
+        "The Dashboard and Value Summary sheets roll everything up by room and by category, giving you a clean record for insurance, a move, or a household that simply owns more than it can remember. 26 example items show how the value and warranty columns behave before you replace them with your own."
+      ],
+      "bestFor": "Homeowners and renters who want an insurance-ready record of their belongings and an early warning before warranties lapse.",
+      "includes": [
+        "Inventory sheet with 500 item rows: room, category, purchase date and price, current value, warranty length, serial or model number, receipt flag and notes",
+        "Warranty end date and status calculated from purchase date and warranty months, refreshed daily",
+        "Dashboard with items tracked, total purchase cost, current value, value retained and a warranty watch list",
+        "Value Summary with totals and share of value by room and by category",
+        "Example data, dropdown lists and data validation that keep rooms and categories consistent",
+        "Instructions sheet and print-ready layouts"
+      ],
+      "deliverables": [
+        "../catalog/home-inventory-tracker.xlsx"
+      ],
+      "contentsLabel": "The sheets",
+      "contents": [
+        {
+          "name": "Dashboard",
+          "detail": "Items tracked, purchase cost, current value, value retained, a warranty watch list and two charts."
+        },
+        {
+          "name": "Inventory",
+          "detail": "One row per item: item ID, room, category, purchase date and price, current value, warranty months, warranty end and status, serial or model number, receipt flag and notes."
+        },
+        {
+          "name": "Value Summary",
+          "detail": "Purchase cost, current value and share of value by room, by category and across both — a clear snapshot for insurance records."
+        },
+        {
+          "name": "Instructions",
+          "detail": "How warranty dates and statuses are calculated, and how to keep the list tidy as it grows."
+        },
+        {
+          "name": "Lists",
+          "detail": "The dropdown options for rooms, categories and purchase settings. Edit them to match your home."
+        }
+      ],
+      "fileSize": "41 KB"
+    },
+    {
+      "slug": "client-project-tracker",
+      "title": "Client Project & Invoice Tracker",
+      "subtitle": "Projects, time, invoices and clients in one workbook that shows what you are owed.",
+      "price": 9,
+      "category": "spreadsheets",
+      "format": "Excel workbook",
+      "formatLong": "Excel workbook (.xlsx)",
+      "bytes": 73950,
+      "cover": "covers/client-project-tracker.svg",
+      "coverAlt": "Client Project & Invoice Tracker cover — Excel workbook, $9",
+      "accent": "#1d4ed8",
+      "accentSoft": "#e6ecfb",
+      "facts": [
+        "7 sheets",
+        "3,277 live formulas",
+        "Time log to invoice",
+        "2 charts"
+      ],
+      "description": [
+        "Running client work from memory gets expensive: hours go unbilled, invoices slip, and it is hard to say which project actually pays. This workbook connects the dots. Log each work session in Time Log, and the Projects sheet shows hours logged, billable value, what has been invoiced and what is still to invoice.",
+        "The Invoices sheet tracks every payment against its due date, flags overdue balances and feeds the Dashboard, where open projects, unbilled work and invoice status sit in one view. The Clients sheet keeps your client directory and default rates, and project rows pull client names straight from that list. Example data covers 5 clients, 8 projects, 36 time entries and 6 invoices."
+      ],
+      "bestFor": "Freelancers, designers, developers and small studios juggling several client projects with a mix of hourly and fixed-fee billing.",
+      "includes": [
+        "Projects sheet with billing type, rate or fee, estimated and logged hours, billable value, invoiced and to-invoice columns",
+        "Time Log that turns work sessions into billable hours for each project",
+        "Invoices sheet where balance, days late and status calculate themselves from today's date",
+        "Clients sheet with your client directory, default rates and active-client count",
+        "Dashboard with open projects, billable hours and value, unbilled work, invoice status and deadline days",
+        "Example data for 5 clients, 8 projects, 36 time entries and 6 invoices",
+        "Instructions sheet, dropdown lists, data validation and print-ready layouts"
+      ],
+      "deliverables": [
+        "../catalog/client-project-tracker.xlsx"
+      ],
+      "contentsLabel": "The sheets",
+      "contents": [
+        {
+          "name": "Dashboard",
+          "detail": "Open projects, billable hours and value, unbilled work, invoice status, deadlines and two charts."
+        },
+        {
+          "name": "Projects",
+          "detail": "Every engagement: project, client, status, billing type, rate or fee, estimated and logged hours, billable value, invoiced, to invoice, start date and deadline."
+        },
+        {
+          "name": "Time Log",
+          "detail": "One row per work session: date, project, task, hours, billable? and the billable hours that feed project values."
+        },
+        {
+          "name": "Invoices",
+          "detail": "Invoice #, project, client, issue and due dates, amount, paid to date, balance, days late and status."
+        },
+        {
+          "name": "Clients",
+          "detail": "Your client directory and default rates; project rows pull client names from here."
+        },
+        {
+          "name": "Instructions",
+          "detail": "How to set up clients, projects and billing types, and how the calculations flow between sheets."
+        },
+        {
+          "name": "Lists",
+          "detail": "Dropdown options for statuses, billing types and other fields."
+        }
+      ],
+      "fileSize": "72 KB"
+    },
+    {
+      "slug": "obsidian-life-os",
+      "title": "Obsidian Life OS Vault",
+      "subtitle": "A plain-Markdown vault for daily notes, projects, goals and reviews — no plugins required.",
+      "price": 15,
+      "category": "obsidian",
+      "format": "Obsidian vault",
+      "formatLong": "Obsidian vault (.zip) — 32 Markdown notes, 6 templates",
+      "bytes": 49024,
+      "cover": "covers/obsidian-life-os.svg",
+      "coverAlt": "Obsidian Life OS Vault cover — Obsidian vault, $15",
+      "accent": "#5b21b6",
+      "accentSoft": "#eee7fb",
+      "facts": [
+        "32 notes",
+        "6 templates",
+        "8 folders",
+        "No community plugins"
+      ],
+      "description": [
+        "Life OS is a ready-to-use Obsidian vault that connects your days, projects, goals and reviews in one place. Unzip it, open the folder as a vault in Obsidian, and start with the Start Here note: a five-minute setup points Templates and Daily notes at the right folders. Both are built-in Obsidian features, so there is nothing to install and no subscription.",
+        "Inside are 26 worked example notes and 6 templates covering daily notes, a projects board, areas of life, goals, weekly, monthly and yearly reviews, meeting notes, a reading list and a decision log. Every note is plain Markdown that stays readable in any text editor, and every internal link already resolves — all 295 of them."
+      ],
+      "bestFor": "Obsidian users — or anyone curious about it — who want a thought-through structure instead of a blank vault and a folder full of half-finished notes.",
+      "includes": [
+        "Start Here guide with a five-minute setup and a short maintenance routine",
+        "8 numbered folders: Inbox, Daily, Projects, Areas, Goals, Templates, Reviews and Resources",
+        "6 templates: Daily Note, Weekly Review, Project, Goal, Meeting Notes and Area",
+        "26 example notes, including 4 projects, 5 areas, a worked goal, and weekly, monthly and yearly reviews",
+        "Built-in Obsidian features only — Templates, Daily notes, links, tags and properties; no community plugins",
+        "A zip that extracts to one Life OS folder"
+      ],
+      "deliverables": [
+        "../catalog/obsidian-life-os.zip"
+      ],
+      "contentsLabel": "The folders",
+      "contents": [
+        {
+          "name": "Start Here",
+          "detail": "Setup in five minutes, a map of the vault and a short maintenance routine."
+        },
+        {
+          "name": "00 Inbox",
+          "detail": "A capture point for notes that do not have a home yet."
+        },
+        {
+          "name": "01 Daily",
+          "detail": "A daily notes index plus two filled-in example days."
+        },
+        {
+          "name": "02 Projects",
+          "detail": "A projects board and four worked projects, from a personal website to a first 10K."
+        },
+        {
+          "name": "03 Areas",
+          "detail": "Five ongoing areas: Career & Work, Finances, Health & Fitness, Home & Environment, Relationships."
+        },
+        {
+          "name": "04 Goals",
+          "detail": "A yearly goals note and one fully worked goal with milestones and linked notes."
+        },
+        {
+          "name": "05 Templates",
+          "detail": "Daily Note, Weekly Review, Project, Goal, Meeting Notes and Area templates."
+        },
+        {
+          "name": "06 Reviews",
+          "detail": "A review index plus example weekly, monthly and yearly reviews."
+        },
+        {
+          "name": "07 Resources",
+          "detail": "Reading list, book notes, decision log, a sample meeting note and the maintenance guide."
+        }
+      ],
+      "fileSize": "48 KB"
+    },
+    {
+      "slug": "travel-planner-pack",
+      "title": "Travel Planner Printable Pack",
+      "subtitle": "An 8-page printable kit to plan the trip, pack the bag and keep the memories.",
+      "price": 7,
+      "category": "printables",
+      "format": "Printable PDF",
+      "formatLong": "Printable PDF — 8 pages, US Letter (8.5 × 11 in)",
+      "bytes": 156839,
+      "cover": "covers/travel-planner-pack.svg",
+      "coverAlt": "Travel Planner Printable Pack cover — 8-page printable PDF, $7",
+      "accent": "#0369a1",
+      "accentSoft": "#e1f1fb",
+      "facts": [
+        "8 pages",
+        "US Letter",
+        "56-item packing list",
+        "Print at home"
+      ],
+      "description": [
+        "This is the trip-planning kit you print once and fill in by hand: a trip-at-a-glance summary, a seven-day itinerary grid, a 56-item packing list grouped into eight panels, a travel budget, a pre-flight checklist with 30 tasks across five stages, a journal page and an emergency contacts sheet.",
+        "Every page is set as a form with room to write, laid out for US Letter paper with fonts embedded so it prints the same on any printer. Print the whole pack for each trip, or just the pages you need — the packing list and budget earn their place on every long weekend."
+      ],
+      "bestFor": "Anyone who plans trips by hand and wants a tidy, printable record of the details — especially useful for multi-stop holidays and family travel.",
+      "includes": [
+        "Page 1 — Cover with contents and a how-to-use strip",
+        "Page 2 — Trip at a Glance",
+        "Page 3 — 7-Day Itinerary",
+        "Page 4 — Packing List: 56 items in 8 panels",
+        "Page 5 — Travel Budget",
+        "Page 6 — Pre-Flight Checklist: 30 tasks in 5 stages",
+        "Page 7 — Travel Journal",
+        "Page 8 — Emergency Contacts"
+      ],
+      "deliverables": [
+        "../catalog/travel-planner-pack.pdf"
+      ],
+      "contentsLabel": "The pages",
+      "contents": [
+        {
+          "name": "1 · Cover",
+          "detail": "Contents at a glance and a short how-to strip."
+        },
+        {
+          "name": "2 · Trip at a Glance",
+          "detail": "The essentials of your trip collected on one page."
+        },
+        {
+          "name": "3 · 7-Day Itinerary",
+          "detail": "A day-by-day grid for a week of plans."
+        },
+        {
+          "name": "4 · Packing List",
+          "detail": "56 items in 8 panels, so nothing gets left on the bed."
+        },
+        {
+          "name": "5 · Travel Budget",
+          "detail": "Plan and total what the trip will cost."
+        },
+        {
+          "name": "6 · Pre-Flight Checklist",
+          "detail": "30 tasks across 5 stages, from booking to boarding."
+        },
+        {
+          "name": "7 · Travel Journal",
+          "detail": "A page for the moments worth remembering."
+        },
+        {
+          "name": "8 · Emergency Contacts",
+          "detail": "Key numbers and contacts, all on one sheet."
+        }
+      ],
+      "fileSize": "153 KB"
+    },
+    {
+      "slug": "budget-debt-payoff-pack",
+      "title": "Budget & Debt Payoff Planner",
+      "subtitle": "An 8-page printable planner for a zero-based budget, a debt payoff plan and a month of spending you can see.",
+      "price": 7,
+      "category": "printables",
+      "format": "Printable PDF",
+      "formatLong": "Printable PDF — 8 pages, US Letter (8.5 × 11 in)",
+      "bytes": 148311,
+      "cover": "covers/budget-debt-payoff-pack.svg",
+      "coverAlt": "Budget & Debt Payoff Planner cover — 8-page printable PDF, $7",
+      "accent": "#166534",
+      "accentSoft": "#e2f2e7",
+      "facts": [
+        "8 pages",
+        "US Letter",
+        "30-day challenge",
+        "Print at home"
+      ],
+      "description": [
+        "A budget only works if you can see it. This 8-page printable pack works one month at a time: give every dollar a job on the zero-based Monthly Budget, list your debts and watch the payoff tally shrink on the Debt Payoff Tracker, then keep the plan visible with a bill calendar and a weekly spending log.",
+        "Alongside the core pages you get a 30-Day No-Spend Challenge, a Savings Goals sheet and a Monthly Progress Review to close the loop. Print a fresh set each month, keep it in a binder and let the paper do the reminding."
+      ],
+      "bestFor": "Anyone paying down debt or building a first real budget who would rather write it down than juggle another app.",
+      "includes": [
+        "Page 1 — Cover with contents and a four-step start-here strip",
+        "Page 2 — Monthly Budget with a zero-based check",
+        "Page 3 — Debt Payoff Tracker with a payoff tally",
+        "Page 4 — Bill Calendar",
+        "Page 5 — Savings Goals",
+        "Page 6 — 30-Day No-Spend Challenge",
+        "Page 7 — Weekly Spending Log",
+        "Page 8 — Monthly Progress Review"
+      ],
+      "deliverables": [
+        "../catalog/budget-debt-payoff-pack.pdf"
+      ],
+      "contentsLabel": "The pages",
+      "contents": [
+        {
+          "name": "1 · Cover",
+          "detail": "Contents at a glance and a four-step start-here strip."
+        },
+        {
+          "name": "2 · Monthly Budget",
+          "detail": "Plan the month's income and spending, with a zero-based check that every dollar has a job."
+        },
+        {
+          "name": "3 · Debt Payoff Tracker",
+          "detail": "List each debt and follow the payoff tally as payments land."
+        },
+        {
+          "name": "4 · Bill Calendar",
+          "detail": "Every bill on one calendar, so due dates stop surprising you."
+        },
+        {
+          "name": "5 · Savings Goals",
+          "detail": "Name your goals, set targets and track what you have put aside."
+        },
+        {
+          "name": "6 · 30-Day No-Spend Challenge",
+          "detail": "A month of small no-spend days to reset your habits."
+        },
+        {
+          "name": "7 · Weekly Spending Log",
+          "detail": "Record what you actually spent, week by week."
+        },
+        {
+          "name": "8 · Monthly Progress Review",
+          "detail": "Look back at the month, note what worked and set up the next one."
+        }
+      ],
+      "fileSize": "145 KB"
+    },
+    {
+      "slug": "minimal-ui-icons",
+      "title": "Minimal UI Icon Pack",
+      "subtitle": "60 original stroke icons on a 24px grid, ready to paste into sites, apps, slides and dashboards.",
+      "price": 9,
+      "category": "icons",
+      "format": "SVG icon pack",
+      "formatLong": "SVG icon pack (.zip) — 60 icons, manifest, README",
+      "bytes": 23157,
+      "cover": "covers/minimal-ui-icons.svg",
+      "coverAlt": "Minimal UI Icon Pack cover — 60 SVG icons, $9",
+      "accent": "#334155",
+      "accentSoft": "#e8edf3",
+      "facts": [
+        "60 icons",
+        "8 groups",
+        "24 × 24 grid",
+        "Commercial use"
+      ],
+      "description": [
+        "A consistent set of 60 hand-drawn interface icons in one style: a 24 × 24 grid, a 1.75 px rounded stroke, no fills, gradients or transforms, and a currentColor stroke so every icon takes on the text colour of whatever it sits in.",
+        "Each icon is a plain SVG file you can open in a text editor and paste inline, or load as an image. A manifest.json groups the set by purpose and tags every icon, so finding the right one — home, receipt, bell, umbrella — takes seconds. Use them in personal and commercial work; no attribution required."
+      ],
+      "bestFor": "Indie developers, designers and founders who want a coherent icon set for a landing page, dashboard, presentation deck or README without subscribing to an icon service.",
+      "includes": [
+        "60 SVG icons in 8 groups: navigation (8), actions (9), files (7), media (6), commerce (8), communication (6), status (9) and weather (7)",
+        "24 × 24 viewBox, stroke-based, currentColor, rounded caps and joins — scales cleanly from 16 px to 48 px and beyond",
+        "manifest.json with the name, group and tags of every icon",
+        "README with paste-in examples plus sizing and stroke-weight tips",
+        "Personal and commercial licence: use them in client work, products and slides, no attribution required"
+      ],
+      "deliverables": [
+        "../catalog/minimal-ui-icons.zip"
+      ],
+      "contentsLabel": "The icon groups",
+      "contents": [
+        {
+          "name": "Navigation · 8",
+          "detail": "home, compass, map-pin, menu, arrow-left, arrow-right, arrow-up, arrow-down"
+        },
+        {
+          "name": "Actions · 9",
+          "detail": "search, edit, trash, plus, check, copy, download, refresh, settings"
+        },
+        {
+          "name": "Files · 7",
+          "detail": "folder, file, file-text, clipboard, paperclip, archive, save"
+        },
+        {
+          "name": "Media · 6",
+          "detail": "image, camera, video, music, play, volume"
+        },
+        {
+          "name": "Commerce · 8",
+          "detail": "cart, bag, credit-card, tag, gift, package, receipt, trending-up"
+        },
+        {
+          "name": "Communication · 6",
+          "detail": "mail, message-circle, phone, send, bell, share"
+        },
+        {
+          "name": "Status · 9",
+          "detail": "check-circle, alert-triangle, info, x-circle, help-circle, lock, unlock, star, eye"
+        },
+        {
+          "name": "Weather · 7",
+          "detail": "sun, moon, cloud, cloud-rain, zap, umbrella, wind"
+        }
+      ],
+      "licenseNote": "Licence: personal and commercial use, no attribution. You may not resell or redistribute the icon files themselves as an icon pack or competing download.",
+      "fileSize": "23 KB"
+    },
+    {
+      "slug": "everything-bundle",
+      "title": "Everything Bundle",
+      "subtitle": "All seven Solo Desk Kit products — every tracker, vault, planner and icon pack — for $29.",
+      "price": 29,
+      "compareAt": 68,
+      "category": "bundle",
+      "isBundle": true,
+      "badge": "Best value",
+      "format": "Bundle",
+      "formatLong": "All 7 files: 3 Excel workbooks, 2 printable PDFs, 2 ZIP archives",
+      "bytes": 543380,
+      "cover": "covers/everything-bundle.svg",
+      "coverAlt": "Everything Bundle cover — all 7 products for $29",
+      "accent": "#92400e",
+      "accentSoft": "#fbefd5",
+      "facts": [
+        "7 products",
+        "Save $39 (57%)",
+        "7 files",
+        "One-time payment"
+      ],
+      "description": [
+        "The whole Solo Desk Kit in one purchase: three Excel trackers (freelance income and tax, home inventory and warranties, client projects and invoices), the Obsidian Life OS vault, both 8-page printable planner packs and the 60-icon Minimal UI set.",
+        "Bought separately, the seven products cost $68. The bundle is $29, so you save $39 (57%). Every file is the same one sold in the individual listings: .xlsx workbooks, print-ready US Letter PDFs, a plugin-free Obsidian vault and plain SVG icons."
+      ],
+      "bestFor": "Solo operators, freelancers and anyone setting up their own desk who wants the whole toolset in one purchase instead of seven.",
+      "includes": [
+        "Freelance Income & Tax Tracker — Excel workbook ($12 value)",
+        "Home Inventory & Warranty Tracker — Excel workbook ($9 value)",
+        "Client Project & Invoice Tracker — Excel workbook ($9 value)",
+        "Obsidian Life OS Vault — 32-note vault, no plugins ($15 value)",
+        "Travel Planner Printable Pack — 8-page PDF ($7 value)",
+        "Budget & Debt Payoff Planner — 8-page PDF ($7 value)",
+        "Minimal UI Icon Pack — 60 SVG icons ($9 value)"
+      ],
+      "deliverables": [
+        "../catalog/freelance-income-tax-tracker.xlsx",
+        "../catalog/home-inventory-tracker.xlsx",
+        "../catalog/client-project-tracker.xlsx",
+        "../catalog/obsidian-life-os.zip",
+        "../catalog/travel-planner-pack.pdf",
+        "../catalog/budget-debt-payoff-pack.pdf",
+        "../catalog/minimal-ui-icons.zip"
+      ],
+      "includesSlugs": [
+        "freelance-income-tax-tracker",
+        "home-inventory-tracker",
+        "client-project-tracker",
+        "obsidian-life-os",
+        "travel-planner-pack",
+        "budget-debt-payoff-pack",
+        "minimal-ui-icons"
+      ],
+      "contentsLabel": null,
+      "contents": [],
+      "fileSize": "531 KB"
+    }
+  ]
+}
