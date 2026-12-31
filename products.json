@@ -718,6 +718,103 @@
       "fileSize": "211 KB"
     },
     {
+      "slug": "baby-first-year-tracker",
+      "title": "Baby's First Year Tracker & Memory Book",
+      "subtitle": "A 14-page US Letter fill-in keepsake for milestones, feeding, sleep, growth and all the little firsts of baby's first year — print at home and write by hand.",
+      "price": 9,
+      "category": "printables",
+      "format": "Printable PDF",
+      "formatLong": "Printable PDF (.pdf) — 14 pages, US Letter",
+      "bytes": 190843,
+      "cover": "covers/baby-first-year-tracker.svg",
+      "coverAlt": "Baby's First Year Tracker & Memory Book cover — printable PDF, 14 pages, $9",
+      "accent": "#4f78a0",
+      "accentSoft": "#e2ecf5",
+      "facts": [
+        "14 pages",
+        "US Letter",
+        "Print at home",
+        "Keepsake pages"
+      ],
+      "description": [
+        "One calm, beautiful place to record the everyday rhythm of baby's first year and the once-in-a-lifetime moments you never want to forget. Spacious logs cover the practical things — feeds, sleep, diapers, medicine, growth and appointments — and keepsake pages hold the tender ones: your birth story, first holidays, handprints and a birthday wish.",
+        "Designed in soft dusty blue, sage, warm cream and blush with rounded cards and gentle serif type, every page is made to be written in and kept. There is no rigid schedule — print all 14 pages or only the ones you need. This is a printable PDF for printing and handwriting; it is not a hyperlinked or editable digital planner, and no physical book is shipped."
+      ],
+      "bestFor": "New and expecting parents, second- or later-time parents who want a fresh book for the newest little one, and grandparents or friends looking for a thoughtful baby shower or new-baby gift.",
+      "includes": [
+        "Cover (\"Welcome, little one\") plus a before-baby-arrives page with hospital bag and birth preferences",
+        "Birth story page and a milestones checklist from first smile to first birthday, with date lines",
+        "Monthly growth log (12 rows: weight, length, head, clothing size) and a vaccination & appointment record",
+        "Feeding log (13 rows), sleep log with a colour-in 24-hour band (10 rows), and a diaper & medicine log",
+        "First holidays & visitors page and an \"all about me\" favourites time capsule",
+        "Handprint & footprint keepsake frames and a first birthday page",
+        "Photos & keepsake notes page with two photo spaces and a keepsake checklist"
+      ],
+      "deliverables": [
+        "../products-v2/baby-first-year-tracker/baby-first-year-tracker.pdf"
+      ],
+      "contentsLabel": "The pages",
+      "contents": [
+        {
+          "name": "1 · Cover",
+          "detail": "\"Welcome, little one\" with space for baby's name, birth date, weight, length and home."
+        },
+        {
+          "name": "2 · Before baby arrives",
+          "detail": "Hospital bag checklist, birth preferences and a before-the-big-day checklist."
+        },
+        {
+          "name": "3 · Birth story",
+          "detail": "Birth details at a glance, the story of your arrival, first moments, first outfit, first song and the meaning of baby's name."
+        },
+        {
+          "name": "4 · Milestones checklist",
+          "detail": "First smile, laugh, rolling, sitting, crawling, first tooth, first foods, first word, first steps and first birthday, each with a date line."
+        },
+        {
+          "name": "5 · Monthly growth log",
+          "detail": "12 rows for month, date, weight, length, head, clothing size and notes."
+        },
+        {
+          "name": "6 · Feeding log",
+          "detail": "Feed-type tick boxes, a tally strip and a 13-row log for time, feed type, amount, side or minutes, diaper and notes."
+        },
+        {
+          "name": "7 · Sleep log",
+          "detail": "Night and nap totals, a colour-in 24-hour sleep band and a 10-row sleep log."
+        },
+        {
+          "name": "8 · Diaper & medicine log",
+          "detail": "8 diaper rows and a 4-row medicine and vitamin log with space for reactions or questions."
+        },
+        {
+          "name": "9 · Vaccination & appointment record",
+          "detail": "Care-team details and 10 rows for date, age, appointment or vaccine, done tick, next due and notes."
+        },
+        {
+          "name": "10 · First holidays & visitors",
+          "detail": "10 occasion rows with date and memory lines, a visitor list and five traditions-and-firsts prompts."
+        },
+        {
+          "name": "11 · All about me",
+          "detail": "A little time capsule of nicknames, favourites, giggles, words, tricks and personality notes, plus a spot for a photo or drawing."
+        },
+        {
+          "name": "12 · Handprint & footprint keepsake",
+          "detail": "Two large framed print areas with date and age fields and a short how-to."
+        },
+        {
+          "name": "13 · First birthday",
+          "detail": "The big day, weight, length, theme, how you celebrated, guests, the cake and a birthday wish."
+        },
+        {
+          "name": "14 · Photos & keepsake notes",
+          "detail": "Two photo spaces, a keepsake checklist, storage notes and a memory-you-never-want-to-forget page."
+        }
+      ],
+      "fileSize": "186 KB"
+    },
+    {
       "slug": "everything-bundle",
       "title": "Everything Bundle",
       "subtitle": "All seven Solo Desk Kit products — every tracker, vault, planner and icon pack — for $29.",
