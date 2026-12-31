@@ -541,6 +541,200 @@
         "fileSize": "23 KB"
       },
       {
+        "slug": "adhd-home-cleaning-pack",
+        "title": "ADHD-Friendly Home & Cleaning Hub",
+        "subtitle": "A 14-page US Letter printable reset planner — 10-minute resets, room-by-room cards, gentle energy plans and simple trackers, fill in by hand or annotate on a tablet.",
+        "price": 9,
+        "category": "printables",
+        "format": "Printable PDF",
+        "formatLong": "Printable PDF (.pdf) — 14 pages, US Letter",
+        "bytes": 176218,
+        "cover": "covers/adhd-home-cleaning-pack.svg",
+        "coverAlt": "ADHD-Friendly Home & Cleaning Hub cover — printable PDF, 14 pages, $9",
+        "accent": "#4f7a5f",
+        "accentSoft": "#e2efe3",
+        "facts": [
+          "14 pages",
+          "US Letter",
+          "10-minute resets",
+          "Print or annotate"
+        ],
+        "description": [
+          "A calm, practical set of printable tools for days when the house feels loud and starting feels impossible. Each page lowers the bar enough to begin: a 10-minute reset, one room card with an \"if you only do one thing\" fallback, a 5-item declutter rule, or a low-energy plan that still counts.",
+          "It is written in short, clear prompts with generous space to write — a daily reset, a weekly reset by room, a 12-week schedule with a streak grid that treats restarts as normal, laundry and dishes rescue pages, and a brain-dump page that ends in one next tiny step. It is not medical advice, diagnosis or therapy."
+        ],
+        "bestFor": "Adults with ADHD or executive-function challenges, anyone overwhelmed by housework after burnout, illness or a busy season, and coaches, organisers or support workers who want a low-pressure printable tool.",
+        "includes": [
+          "How to use: the 2-minute reset, body doubling and the timer method",
+          "Daily 10-minute reset checklist and weekly reset by room",
+          "Monthly deep-clean rotation for all 12 months",
+          "12-week rotating cleaning schedule with a monthly habit and streak grid",
+          "Six room reset cards: kitchen and bathroom, bedroom and living room, laundry and entryway",
+          "Laundry system (three-basket rule, weekly load board) and dishes rescue with 2, 10 and 20-minute options",
+          "Declutter page with the 5-item rule, low- vs high-energy day plans, and a brain dump page"
+        ],
+        "deliverables": [
+          "../products-v2/adhd-home-cleaning-pack/ADHD-Friendly-Home-Cleaning-Hub.pdf"
+        ],
+        "contentsLabel": "The pages",
+        "contents": [
+          {
+            "name": "1 · Cover",
+            "detail": "Title page in a muted sage, cream and charcoal palette."
+          },
+          {
+            "name": "2 · How to use this pack",
+            "detail": "The 2-minute reset, body doubling and the timer method."
+          },
+          {
+            "name": "3 · Daily 10-minute reset",
+            "detail": "A short checklist of 10 small tasks."
+          },
+          {
+            "name": "4 · Weekly reset by room",
+            "detail": "A gentle weekly pass through each room."
+          },
+          {
+            "name": "5 · Monthly deep-clean rotation",
+            "detail": "One focus area for each of the 12 months."
+          },
+          {
+            "name": "6 · 12-week cleaning schedule",
+            "detail": "Rotating weekly schedule with a monthly habit and streak grid."
+          },
+          {
+            "name": "7 · Room reset cards: Kitchen & Bathroom",
+            "detail": "Each card includes an \"if you only do one thing\" fallback."
+          },
+          {
+            "name": "8 · Room reset cards: Bedroom & Living room",
+            "detail": "Two more room cards with the same low-bar format."
+          },
+          {
+            "name": "9 · Room reset cards: Laundry & Entryway",
+            "detail": "Two more room cards for the busiest drop zones."
+          },
+          {
+            "name": "10 · Laundry system",
+            "detail": "The three-basket rule and a weekly load board."
+          },
+          {
+            "name": "11 · Dishes & kitchen rescue",
+            "detail": "2, 10 and 20-minute options for the sink and counters."
+          },
+          {
+            "name": "12 · Declutter page",
+            "detail": "The 5-item rule, one small area at a time."
+          },
+          {
+            "name": "13 · Energy day plans",
+            "detail": "Low-energy day plan vs high-energy day plan."
+          },
+          {
+            "name": "14 · Brain dump",
+            "detail": "Empty your head, then choose one next tiny step."
+          }
+        ],
+        "fileSize": "172 KB"
+      },
+      {
+        "slug": "moving-planner-workbook",
+        "title": "Moving Planner Workbook",
+        "subtitle": "A 14-page US Letter printable moving binder — 8-week timeline, budget tracker, box log, room-by-room checklists, utilities tracker and first-week plan.",
+        "price": 9,
+        "category": "printables",
+        "format": "Printable PDF",
+        "formatLong": "Printable PDF (.pdf) — 14 pages, US Letter",
+        "bytes": 216573,
+        "cover": "covers/moving-planner-workbook.svg",
+        "coverAlt": "Moving Planner Workbook cover — printable PDF, 14 pages, $9",
+        "accent": "#26385c",
+        "accentSoft": "#e1e7f3",
+        "facts": [
+          "14 pages",
+          "US Letter",
+          "8-week timeline",
+          "Undated"
+        ],
+        "description": [
+          "A move is dozens of small decisions wearing one big label. This workbook turns that list into a clear route: what to do eight weeks out, what to pack this weekend, what to confirm the night before, and how to make the new place feel manageable in the first seven days.",
+          "It is a clean, modern printable binder with structured fields, checkboxes and comparison grids: an 8-week timeline with four tasks per week, a budget table with estimate and actual columns, a 20-row box log, eight room packing cards, utilities and address changes, a three-home comparison sheet, rental and landlord tracker, move-day schedule and a day-by-day first-week checklist. It is undated and filled in by hand or with tablet annotation."
+        ],
+        "bestFor": "Renters, first-time movers and homeowners planning a local or long-distance move — and families, couples, roommates or professional organisers who want one shared place for boxes, costs and tasks.",
+        "includes": [
+          "8-week moving timeline checklist, working from week 8 down to week 1",
+          "Moving budget tracker with estimate, actual, paid and notes columns",
+          "Box inventory and labelling log: 20 numbered rows plus a label template",
+          "Room-by-room packing checklist with eight room cards",
+          "Utilities and address change tracker: 17 rows in three groups",
+          "House-hunting comparison sheet for three homes (40-point scoring) and a rental application / landlord tracker",
+          "Move-day schedule with bag and final walk-through checklists, plus a first-week in the new home plan"
+        ],
+        "deliverables": [
+          "../products-v2/moving-planner-workbook/Moving-Planner-Workbook.pdf"
+        ],
+        "contentsLabel": "The pages",
+        "contents": [
+          {
+            "name": "1 · Cover",
+            "detail": "Title page in deep navy, warm grey and coral."
+          },
+          {
+            "name": "2 · 8-week timeline",
+            "detail": "Four clear tasks for each week from week 8 to week 1."
+          },
+          {
+            "name": "3 · Moving budget tracker",
+            "detail": "Estimate, actual, paid and notes columns with space for contingency."
+          },
+          {
+            "name": "4 · Box inventory log",
+            "detail": "20 numbered rows for number, room, contents, fragile and unpack-first priority, plus a label template."
+          },
+          {
+            "name": "5 · Room-by-room packing",
+            "detail": "Eight focused room checklists."
+          },
+          {
+            "name": "6 · Utilities & address changes",
+            "detail": "17 rows in three groups for utilities, mail forwarding and address updates."
+          },
+          {
+            "name": "7 · House-hunting comparison",
+            "detail": "Compare three homes on the same 40-point scoring sheet."
+          },
+          {
+            "name": "8 · Rental applications & landlords",
+            "detail": "Log applications, landlord contacts and questions to ask before you apply."
+          },
+          {
+            "name": "9 · Move-day schedule",
+            "detail": "Hour-by-hour plan with a move-day bag and final walk-through checklist."
+          },
+          {
+            "name": "10 · First week in the new home",
+            "detail": "Days 1–7 checklist plus a first-night box list."
+          },
+          {
+            "name": "11 · Maintenance & service providers",
+            "detail": "Log providers, home essentials and seasonal reminders."
+          },
+          {
+            "name": "12 · Donation & sale log",
+            "detail": "Track what leaves the house and what it raised."
+          },
+          {
+            "name": "13 · Contacts & important numbers",
+            "detail": "Four groups of contacts plus a new-address strip."
+          },
+          {
+            "name": "14 · Notes & next steps",
+            "detail": "Dot-grid page with a \"remember three things\" strip."
+          }
+        ],
+        "fileSize": "211 KB"
+      },
+      {
         "slug": "everything-bundle",
         "title": "Everything Bundle",
         "subtitle": "All seven Solo Desk Kit products — every tracker, vault, planner and icon pack — for $29.",
@@ -1150,6 +1344,12 @@
         "checkoutUrl": ""
       },
       "minimal-ui-icons": {
+        "checkoutUrl": ""
+      },
+      "adhd-home-cleaning-pack": {
+        "checkoutUrl": ""
+      },
+      "moving-planner-workbook": {
         "checkoutUrl": ""
       },
       "everything-bundle": {
