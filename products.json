@@ -904,6 +904,152 @@
       "fileSize": "574 KB"
     },
     {
+      "slug": "paycheck-budget-tracker",
+      "title": "Biweekly Paycheck Budget & Sinking Funds Tracker",
+      "subtitle": "A paycheck-by-paycheck Excel budget that gives every bill a job on Check A or Check B and keeps sinking funds on track.",
+      "price": 10,
+      "category": "spreadsheets",
+      "format": "Excel workbook",
+      "formatLong": "Excel workbook (.xlsx)",
+      "bytes": 44788,
+      "cover": "covers/paycheck-budget-tracker.svg",
+      "coverAlt": "Biweekly Paycheck Budget & Sinking Funds Tracker cover — Excel workbook, $10",
+      "accent": "#65521b",
+      "accentSoft": "#f5eeda",
+      "facts": [
+        "8 sheets",
+        "490 live formulas",
+        "6 sinking funds",
+        "Check A / Check B plan"
+      ],
+      "description": [
+        "A paycheck-by-paycheck budget for people paid every two weeks (or twice a month) who want to stop guessing. Give every check a job before it lands: assign each bill to Check A or Check B, set a monthly amount aside for sinking funds, log what you actually spend and see what is left on one dashboard.",
+        "It ships with a sample spanning Dec 2026–Mar 2027 so every card, chart and check is alive on first open — in January 2027 income is $6,375, bills $2,311, spending $1,030.34, savings $1,165 and left to spend $1,868.66. Recalculated in Microsoft Excel with zero error cells across default, changed-controls and cleared-inputs scenarios."
+      ],
+      "bestFor": "Anyone budgeting around a biweekly or twice-monthly paycheck — individuals, couples and households — who wants to see what each check has to cover before payday, without a bank connection or account.",
+      "includes": [
+        "Dashboard — six live cards (income, bills, spent, savings, left to spend, sinking funds saved), a Check A / Check B plan, a bill checklist, top spending categories and two charts",
+        "Paychecks — up to 40 checks with automatic deductions, net pay, extra-to-savings and bills-covered totals",
+        "Bills — a recurring monthly plan for up to 40 bills, each tagged to Check A or Check B, with paid/open tracking and per-check totals",
+        "Sinking Funds — six funds with target, monthly set-aside, saved, remaining, progress and status",
+        "Spending Log — 200 rows with category drop-downs, payment method and monthly filtering",
+        "Monthly Summary — twelve months for any year you type, with income, bills, spending, savings, left over, savings rate and status",
+        "Instructions — a plain-language setup guide and a quick start, plus a hidden Lists sheet driving every drop-down"
+      ],
+      "deliverables": [
+        "../products-v2/paycheck-budget-tracker/paycheck-budget-tracker.xlsx"
+      ],
+      "contentsLabel": "The sheets",
+      "contents": [
+        {
+          "name": "Dashboard",
+          "detail": "Six live cards (income, bills, spent, savings, left to spend, sinking funds saved), the Check A / Check B plan, a bill checklist, top spending categories and two charts. Pick the budget month from a drop-down."
+        },
+        {
+          "name": "Paychecks",
+          "detail": "Up to 40 checks with automatic deductions, net pay, extra-to-savings and bills-covered totals."
+        },
+        {
+          "name": "Bills",
+          "detail": "A recurring monthly plan for up to 40 bills, each tagged to Check A or Check B, with paid/open tracking and per-check totals."
+        },
+        {
+          "name": "Sinking Funds",
+          "detail": "Six funds with target, monthly set-aside, saved, remaining, progress and status."
+        },
+        {
+          "name": "Spending Log",
+          "detail": "200 rows with category drop-downs, payment method and monthly filtering."
+        },
+        {
+          "name": "Monthly Summary",
+          "detail": "Twelve months for any year you type, with income, bills, spending, savings, left over, savings rate and status."
+        },
+        {
+          "name": "Instructions",
+          "detail": "A plain-language setup guide and a quick start."
+        },
+        {
+          "name": "Lists",
+          "detail": "The hidden sheet holding every drop-down option."
+        }
+      ],
+      "fileSize": "44 KB"
+    },
+    {
+      "slug": "job-application-tracker",
+      "title": "Job Application Tracker",
+      "subtitle": "One Excel dashboard to track every application, interview, recruiter and offer — and see which follow-ups are overdue or due today.",
+      "price": 7,
+      "category": "spreadsheets",
+      "format": "Excel workbook",
+      "formatLong": "Excel workbook (.xlsx)",
+      "bytes": 46417,
+      "cover": "covers/job-application-tracker.svg",
+      "coverAlt": "Job Application Tracker cover — Excel workbook, $7",
+      "accent": "#3a4f9e",
+      "accentSoft": "#e5e9f8",
+      "facts": [
+        "8 sheets",
+        "397 live formulas",
+        "Tracks 200 roles",
+        "Overdue follow-up flags"
+      ],
+      "description": [
+        "Stop hunting through inboxes and browser tabs to remember which role needs a follow-up. This job search tracker keeps every application, interview round, recruiter and offer on one dashboard, and flags follow-ups that are overdue or due today for active roles.",
+        "It arrives with a realistic 24-role sample search (Oct–Dec 2026) so every card, table and chart is alive on first open: 21 applications sent, 13 responses (62% response rate), 9 interview rounds, 1 offer, 6 follow-ups due and 3 of 10 weekly goals met. Recalculated in Microsoft Excel with zero error cells across default, changed-inputs and cleared-inputs scenarios."
+      ],
+      "bestFor": "Active job seekers applying to more than a handful of roles — career switchers, new graduates and anyone running a structured search who wants to remember who to follow up with and when.",
+      "includes": [
+        "Dashboard — six live cards (applications sent, responses, interview rounds, offers, response rate, follow-ups due), a pipeline-by-status table, a follow-ups-due-now snapshot, an insight strip and two charts (funnel and source breakdown)",
+        "Applications — up to 200 roles with company, role, location, source, dates, salary range, contact, status, next action and notes, with status pills and automatic overdue/amber highlighting on active roles",
+        "Interviews — up to 40 rounds with date and time, interviewer, type, prep notes, outcome and whether a thank-you was sent",
+        "Recruiter Contacts — up to 30 people with contact details, last contact, follow-up date and a calculated status: Overdue, Due today, Scheduled or No date set",
+        "Offers — compare up to 10 offers on base, bonus, benefits, decision date and status, with Total Cash Compensation calculated for you",
+        "Weekly Goals — a 10-week view starting from any Monday you type, counting applications and interview rounds automatically from the other sheets",
+        "Instructions — a five-minute start guide, sheet guide, formula explanations and a status cheat sheet, plus a hidden Lists sheet for every drop-down"
+      ],
+      "deliverables": [
+        "../products-v2/job-application-tracker/job-application-tracker.xlsx"
+      ],
+      "contentsLabel": "The sheets",
+      "contents": [
+        {
+          "name": "Dashboard",
+          "detail": "Six live cards (applications sent, responses, interview rounds, offers, response rate, follow-ups due), a pipeline-by-status table, a follow-ups-due-now snapshot sorted overdue first, an insight strip and two charts."
+        },
+        {
+          "name": "Applications",
+          "detail": "Up to 200 roles with company, role, location, source, date applied, salary range, contact, status, next action, next action date, follow-up date, days since applied and notes."
+        },
+        {
+          "name": "Interviews",
+          "detail": "Up to 40 rounds with date and time, interviewer, type, prep notes, outcome and whether a thank-you was sent."
+        },
+        {
+          "name": "Recruiter Contacts",
+          "detail": "Up to 30 people with contact details, last contact, follow-up date and a calculated status: Overdue, Due today, Scheduled or No date set."
+        },
+        {
+          "name": "Offers",
+          "detail": "Compare up to 10 offers on base, bonus, benefits, decision date and status; Total Cash Compensation is calculated for you."
+        },
+        {
+          "name": "Weekly Goals",
+          "detail": "A 10-week view starting from any Monday you type; applications and interview rounds are counted automatically from the other sheets."
+        },
+        {
+          "name": "Instructions",
+          "detail": "A five-minute start guide, sheet guide, formula explanations and a status cheat sheet."
+        },
+        {
+          "name": "Lists",
+          "detail": "The hidden sheet holding every drop-down option."
+        }
+      ],
+      "fileSize": "45 KB"
+    },
+    {
       "slug": "everything-bundle",
       "title": "Everything Bundle",
       "subtitle": "All seven Solo Desk Kit products — every tracker, vault, planner and icon pack — for $29.",
