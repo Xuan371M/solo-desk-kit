@@ -24,6 +24,27 @@
     },
     "everything-bundle": {
       "checkoutUrl": ""
+    },
+    "writer-studio-vault": {
+      "checkoutUrl": ""
+    },
+    "student-life-os-vault": {
+      "checkoutUrl": ""
+    },
+    "wedding-budget-tracker": {
+      "checkoutUrl": ""
+    },
+    "etsy-seller-finance-tracker": {
+      "checkoutUrl": ""
+    },
+    "wedding-planner-pack": {
+      "checkoutUrl": ""
+    },
+    "student-semester-planner": {
+      "checkoutUrl": ""
+    },
+    "sudoku-puzzles-100": {
+      "checkoutUrl": ""
     }
   }
 }

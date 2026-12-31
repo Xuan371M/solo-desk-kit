@@ -18,7 +18,7 @@
   const FALLBACK_PRODUCTS = {
     "store": {
       "name": "Solo Desk Kit",
-      "tagline": "Digital tools for the one-person business",
+      "tagline": "Practical digital tools for work, home and life",
       "currency": "USD",
       "currencySymbol": "$",
       "priceNote": "One-time payment · USD"
@@ -55,7 +55,7 @@
         "format": "Excel workbook",
         "formatLong": "Excel workbook (.xlsx)",
         "bytes": 50397,
-        "cover": "../covers/freelance-income-tax-tracker.svg",
+        "cover": "covers/freelance-income-tax-tracker.svg",
         "coverAlt": "Freelance Income & Tax Tracker cover — Excel workbook, $12",
         "accent": "#0f766e",
         "accentSoft": "#e2f3ef",
@@ -124,7 +124,7 @@
         "format": "Excel workbook",
         "formatLong": "Excel workbook (.xlsx)",
         "bytes": 41702,
-        "cover": "../covers/home-inventory-tracker.svg",
+        "cover": "covers/home-inventory-tracker.svg",
         "coverAlt": "Home Inventory & Warranty Tracker cover — Excel workbook, $9",
         "accent": "#9a3412",
         "accentSoft": "#fcece1",
@@ -184,7 +184,7 @@
         "format": "Excel workbook",
         "formatLong": "Excel workbook (.xlsx)",
         "bytes": 73950,
-        "cover": "../covers/client-project-tracker.svg",
+        "cover": "covers/client-project-tracker.svg",
         "coverAlt": "Client Project & Invoice Tracker cover — Excel workbook, $9",
         "accent": "#1d4ed8",
         "accentSoft": "#e6ecfb",
@@ -253,7 +253,7 @@
         "format": "Obsidian vault",
         "formatLong": "Obsidian vault (.zip) — 32 Markdown notes, 6 templates",
         "bytes": 49024,
-        "cover": "../covers/obsidian-life-os.svg",
+        "cover": "covers/obsidian-life-os.svg",
         "coverAlt": "Obsidian Life OS Vault cover — Obsidian vault, $15",
         "accent": "#5b21b6",
         "accentSoft": "#eee7fb",
@@ -329,7 +329,7 @@
         "format": "Printable PDF",
         "formatLong": "Printable PDF — 8 pages, US Letter (8.5 × 11 in)",
         "bytes": 156839,
-        "cover": "../covers/travel-planner-pack.svg",
+        "cover": "covers/travel-planner-pack.svg",
         "coverAlt": "Travel Planner Printable Pack cover — 8-page printable PDF, $7",
         "accent": "#0369a1",
         "accentSoft": "#e1f1fb",
@@ -403,7 +403,7 @@
         "format": "Printable PDF",
         "formatLong": "Printable PDF — 8 pages, US Letter (8.5 × 11 in)",
         "bytes": 148311,
-        "cover": "../covers/budget-debt-payoff-pack.svg",
+        "cover": "covers/budget-debt-payoff-pack.svg",
         "coverAlt": "Budget & Debt Payoff Planner cover — 8-page printable PDF, $7",
         "accent": "#166534",
         "accentSoft": "#e2f2e7",
@@ -477,7 +477,7 @@
         "format": "SVG icon pack",
         "formatLong": "SVG icon pack (.zip) — 60 icons, manifest, README",
         "bytes": 23157,
-        "cover": "../covers/minimal-ui-icons.svg",
+        "cover": "covers/minimal-ui-icons.svg",
         "coverAlt": "Minimal UI Icon Pack cover — 60 SVG icons, $9",
         "accent": "#334155",
         "accentSoft": "#e8edf3",
@@ -552,7 +552,7 @@
         "format": "Bundle",
         "formatLong": "All 7 files: 3 Excel workbooks, 2 printable PDFs, 2 ZIP archives",
         "bytes": 543380,
-        "cover": "../covers/everything-bundle.svg",
+        "cover": "covers/everything-bundle.svg",
         "coverAlt": "Everything Bundle cover — all 7 products for $29",
         "accent": "#92400e",
         "accentSoft": "#fbefd5",
@@ -597,6 +597,534 @@
         "contentsLabel": null,
         "contents": [],
         "fileSize": "531 KB"
+      },
+      {
+        "slug": "writer-studio-vault",
+        "title": "Writer Studio Vault",
+        "subtitle": "A plugin-free Obsidian workspace for planning, drafting and revising a novel — 49 notes, 10 templates.",
+        "price": 12,
+        "category": "obsidian",
+        "format": "Obsidian vault",
+        "formatLong": "Obsidian vault (.zip) — 49 Markdown notes, 10 templates",
+        "bytes": 118039,
+        "cover": "covers/writer-studio-vault.svg",
+        "coverAlt": "Writer Studio Vault cover — Obsidian vault, $12",
+        "accent": "#0f4c5c",
+        "accentSoft": "#dbeef2",
+        "facts": [
+          "49 notes",
+          "10 templates",
+          "519 wikilinks resolve",
+          "No community plugins"
+        ],
+        "description": [
+          "A novel is too many moving parts for one folder of loose notes: premise, cast, world rules, scene order, continuity, revision passes and query letters. Writer Studio Vault gives each part a clear home in plain Markdown and links them together, so you can move from a scene card to its chapter, from the chapter to the characters in it, and from a rejection to the next submission.",
+          "It runs on stock Obsidian only — no community plugins, no Dataview, no queries to maintain. The vault arrives with a fully linked speculative-fantasy sample project, The Salt Cartographer, so every system is shown working: act and chapter notes, three written characters, worldbuilding, scene cards, a continuity log, beta feedback, query drafts and a synopsis. All 519 wikilinks were checked and resolve."
+        ],
+        "bestFor": "Novelists and fiction writers who outline, draft and revise long-form stories in Obsidian and want a workspace that works in a fresh install with zero plugins.",
+        "includes": [
+          "49 Markdown notes in 10 organised folders: Start Here, Ideas & Inbox, Manuscript, Characters, Worldbuilding, Plot, Editing, Publishing, Templates and Daily",
+          "10 fill-in templates: Act, Chapter, Character Sheet, Scene Card, Location, Faction, Rules System, Timeline Entry, Idea Capture and Daily Note",
+          "A Manuscript Board in plain Markdown — each act and active chapter's status, word count, target and next action in one table",
+          "Plot tools: story-structure beats, scene cards, a subplot tracker and character arcs",
+          "Editing and publishing kit: revision checklist, continuity log, beta reader feedback tracker, query letter tracker, submissions log, blurb drafts and synopsis",
+          "A fully linked fictional sample project, The Salt Cartographer, woven through the vault",
+          "Plain UTF-8 Markdown that works on desktop and mobile with no third-party account"
+        ],
+        "deliverables": [
+          "../products-v2/writer-studio-vault/writer-studio-vault.zip"
+        ],
+        "contentsLabel": "Inside the vault",
+        "contents": [
+          {
+            "name": "00 Start Here",
+            "detail": "A 5-minute setup, a map of the vault and how the sample project is organised."
+          },
+          {
+            "name": "01 Ideas & Inbox",
+            "detail": "A capture point for premises, images and snippets before they have a home."
+          },
+          {
+            "name": "02 Manuscript",
+            "detail": "Act and chapter notes, example chapters and the Manuscript Board."
+          },
+          {
+            "name": "03 Characters",
+            "detail": "Character sheets plus three fully written fictional characters."
+          },
+          {
+            "name": "04 Worldbuilding",
+            "detail": "Locations, the rules system, factions and a timeline."
+          },
+          {
+            "name": "05 Plot",
+            "detail": "Premise, story-structure beats, scene cards and the subplot tracker."
+          },
+          {
+            "name": "06 Editing",
+            "detail": "Revision checklist, continuity log and beta reader feedback tracker."
+          },
+          {
+            "name": "07 Publishing",
+            "detail": "Query letter tracker, submissions log, blurb drafts and a synopsis."
+          },
+          {
+            "name": "08 Templates",
+            "detail": "The ten fill-in templates: Act, Chapter, Character Sheet, Scene Card, Location, Faction, Rules System, Timeline Entry, Idea Capture and Daily Note."
+          },
+          {
+            "name": "09 Daily",
+            "detail": "Daily note template and example writing-session logs."
+          }
+        ],
+        "fileSize": "115 KB"
+      },
+      {
+        "slug": "student-life-os-vault",
+        "title": "Student Life OS Vault",
+        "subtitle": "A plugin-free Obsidian vault for running a semester — courses, assignments, exams, lecture notes, habits and reviews.",
+        "price": 12,
+        "category": "obsidian",
+        "format": "Obsidian vault",
+        "formatLong": "Obsidian vault (.zip) — 43 Markdown notes, 10 templates",
+        "bytes": 105562,
+        "cover": "covers/student-life-os-vault.svg",
+        "coverAlt": "Student Life OS Vault cover — Obsidian vault, $12",
+        "accent": "#065f46",
+        "accentSoft": "#d9f5e8",
+        "facts": [
+          "43 notes",
+          "10 templates",
+          "614 wikilinks resolve",
+          "No community plugins"
+        ],
+        "description": [
+          "Student Life OS Vault is a complete semester operating system made of plain Markdown notes — built-in callouts, ordinary tables, task lists and wikilinks that work in a fresh Obsidian install. No Dataview queries to debug, no community plugins to maintain, and nothing that breaks the week before midterms.",
+          "The vault arrives fully populated with a coherent fictional Fall 2026 term so you can see how every piece connects, then rename the term and swap in your own courses. An assignment board, exam calendar, grade tracker that explains weighted marks, Cornell lecture notes, a weekly and monthly review rhythm, and habits tied to semester goals are all laid out and linked. All 614 wikilinks were checked and resolve."
+        ],
+        "bestFor": "Students who want one calm place for courses, deadlines, exams and notes in Obsidian — without plugins, subscriptions or a dashboard to maintain.",
+        "includes": [
+          "43 Markdown notes in 10 organised folders: Start Here, Inbox, Courses, Assignments, Exams, Lecture Notes, Goals & Habits, Reviews, Resources and Templates",
+          "10 fill-in templates: Course, Assignment, Exam Prep, Cornell Lecture Notes, Goal Plan, Habit Tracker, Weekly Review, Monthly Review, Resource Note and Daily Note",
+          "A filled Semester Dashboard with the week's deadlines, course status, priorities and quick links to every hub",
+          "Three complete fictional courses (PSY 101, MATH 151, CS 110) with assessment weights, key dates and weekly plans",
+          "An Assignment Board in plain Markdown, a grade tracker with weighted maths explained, and an exam calendar",
+          "Weekly Friday reviews and a month-end review that turn scattered notes into next week's top three priorities",
+          "Plain UTF-8 Markdown that works on desktop and mobile with no third-party account"
+        ],
+        "deliverables": [
+          "../products-v2/student-life-os-vault/student-life-os-vault.zip"
+        ],
+        "contentsLabel": "Inside the vault",
+        "contents": [
+          {
+            "name": "00 Start Here",
+            "detail": "A 5-minute setup, a map of the vault and a walkthrough of a Week 6 snapshot."
+          },
+          {
+            "name": "01 Inbox",
+            "detail": "A capture point for notes and tasks that do not have a home yet."
+          },
+          {
+            "name": "02 Courses",
+            "detail": "Course template and three worked fictional courses: PSY 101, MATH 151 and CS 110."
+          },
+          {
+            "name": "03 Assignments",
+            "detail": "Assignment Board, assignment template and four worked assignment notes."
+          },
+          {
+            "name": "04 Exams",
+            "detail": "Exam prep template, study session log and prep notes for the sample term."
+          },
+          {
+            "name": "05 Lecture Notes",
+            "detail": "Cornell lecture notes template plus worked samples."
+          },
+          {
+            "name": "06 Goals & Habits",
+            "detail": "Goal plan template, habit tracker template and sample semester goals and habits."
+          },
+          {
+            "name": "07 Reviews",
+            "detail": "Weekly and monthly review templates with worked examples."
+          },
+          {
+            "name": "08 Resources",
+            "detail": "Resource note template and a sample resource library."
+          },
+          {
+            "name": "09 Templates",
+            "detail": "The daily note template to round out the ten fill-in templates."
+          }
+        ],
+        "fileSize": "103 KB"
+      },
+      {
+        "slug": "wedding-budget-tracker",
+        "title": "Wedding Budget & Vendor Tracker",
+        "subtitle": "Budget, vendors, payments, guests and gifts in one formula-driven Excel workbook with a dashboard that updates itself.",
+        "price": 12,
+        "category": "spreadsheets",
+        "format": "Excel workbook",
+        "formatLong": "Excel workbook (.xlsx)",
+        "bytes": 67216,
+        "cover": "covers/wedding-budget-tracker.svg",
+        "coverAlt": "Wedding Budget & Vendor Tracker cover — Excel workbook, $12",
+        "accent": "#8c3b58",
+        "accentSoft": "#f7e3e8",
+        "facts": [
+          "8 sheets",
+          "1,249 live formulas",
+          "100 payment rows",
+          "Auto over-budget flags"
+        ],
+        "description": [
+          "Most wedding spreadsheets are a budget table with a guest list bolted on. This one works like a small system: you log each payment once on the Payment Schedule, and the Budget totals, vendor balances, upcoming-payments list and Dashboard all follow from it.",
+          "It arrives with a complete fictional sample wedding so you can see every flag, card and chart working before you replace anything with your own plans: 16 budget categories with estimated versus actual, vendor quotes and balances, a 100-row payment schedule with days-until counts, a 100-row guest list linked to gifts, and a thank-you tracker. Recalculated in Excel with zero error cells."
+        ],
+        "bestFor": "Couples (or planners) who want one calm Excel workbook for the whole wedding budget, vendor payments and guest list — without a subscription app.",
+        "includes": [
+          "Dashboard with budget, spent/committed, remaining and % paid cards, the next six unpaid instalments, an over-budget count and a planned-versus-actual chart",
+          "Budget sheet with 16 editable categories: estimated, actual/committed, paid to date, remaining, still to pay, % used and a status flag",
+          "Vendors sheet: 30 rows with contact, quote, deposit paid, balance, next due date and booking status",
+          "Payment Schedule: 100 rows where balance, days until and status calculate automatically, with vendors pulled from your Vendors list",
+          "Guest List: 100 rows with RSVP, meal, table, +1 and invitation-sent dropdowns, plus an automatic gift-received flag",
+          "Gifts: 100 rows with value, received date, automatic follow-up date and thank-you status",
+          "Hidden Lists sheet driving every dropdown, an Instructions sheet and print-ready layouts"
+        ],
+        "deliverables": [
+          "../products-v2/wedding-budget-tracker/wedding-budget-tracker.xlsx"
+        ],
+        "contentsLabel": "The sheets",
+        "contents": [
+          {
+            "name": "Dashboard",
+            "detail": "Budget, spent/committed, remaining and % paid; still to pay, due in the next 60 days, over-budget categories and guests confirmed; the next six unpaid instalments; a category table and a planned-versus-actual chart."
+          },
+          {
+            "name": "Budget",
+            "detail": "16 editable categories with Estimated Budget, Actual/Committed, Paid to Date, Remaining, Still to Pay, % Used, a Status flag and Notes, plus a TOTAL row and over-budget count."
+          },
+          {
+            "name": "Vendors",
+            "detail": "30 formatted rows: vendor, category dropdown, contact, quote, deposit/paid to date, balance, next due date, booking status and notes."
+          },
+          {
+            "name": "Payment Schedule",
+            "detail": "100 formatted rows: due date, vendor and category dropdowns, amount due, amount paid, and automatic balance, days until and status."
+          },
+          {
+            "name": "Guest List",
+            "detail": "100 formatted rows: guest, party, RSVP, meal, table, +1 and invitation-sent dropdowns, with an automatic gift-received flag."
+          },
+          {
+            "name": "Gifts",
+            "detail": "100 formatted rows: from, relationship, gift, value, received date, thank-you status and date sent, with an automatic follow-up date."
+          },
+          {
+            "name": "Instructions",
+            "detail": "A five-step getting-started guide, a sheet-by-sheet map and the calculation logic behind each sheet."
+          },
+          {
+            "name": "Lists",
+            "detail": "The hidden sheet behind the dropdowns: 16 categories, vendor statuses, RSVP options, meal choices, tables and Yes/No."
+          }
+        ],
+        "fileSize": "66 KB"
+      },
+      {
+        "slug": "etsy-seller-finance-tracker",
+        "title": "Etsy Seller Finance & Order Tracker",
+        "subtitle": "Log each Etsy order once and see real revenue, estimated fees, shipping, materials, net profit and margin — plus a fee and pricing calculator.",
+        "price": 12,
+        "category": "spreadsheets",
+        "format": "Excel workbook",
+        "formatLong": "Excel workbook (.xlsx)",
+        "bytes": 66871,
+        "cover": "covers/etsy-seller-finance-tracker.svg",
+        "coverAlt": "Etsy Seller Finance & Order Tracker cover — Excel workbook, $12",
+        "accent": "#c2410c",
+        "accentSoft": "#fde8d7",
+        "facts": [
+          "8 sheets",
+          "1,048 live formulas",
+          "Fee & pricing calculator",
+          "Monthly profit chart"
+        ],
+        "description": [
+          "Your Etsy shop stats show sales. This workbook shows what you keep. It is built for small handmade, vintage and digital shops that want real profit per order and per product without paying for another monthly app.",
+          "Enter each order once — item, quantity, gross sales, shipping collected, shipping cost and materials cost — and the workbook calculates the four fee lines, total fees, net profit and margin, then rolls everything up into a monthly dashboard, a product margin table and a quarterly tax set-aside. A separate Fee & Pricing Calculator tests any sale price. Fee, mileage and set-aside rates are editable estimates you should confirm against current Etsy and tax rates. Recalculated in Excel with zero error cells."
+        ],
+        "bestFor": "Etsy shop owners and handmade sellers who want to know their true profit per order and per product, and what to set aside for taxes.",
+        "includes": [
+          "Dashboard with revenue, Etsy fees, net profit and margin cards, five insight lines, a 12-month table and a monthly column chart",
+          "Orders sheet with 100 rows: fee lines, total Etsy fees, net profit and margin calculate automatically as you type",
+          "Fee & Pricing Calculator: a single-sale profit tester, five editable fee assumptions and a five-price ladder",
+          "Expenses sheet with 30 operating-expense rows and a 30-row mileage log",
+          "Tax Set-aside sheet with quarterly orders, revenue, fees, order costs, operating expenses, mileage, estimated pre-tax profit and set-aside",
+          "Products sheet: 20 rows with gross margin, estimated Etsy fees and net profit per unit",
+          "Hidden Lists sheet driving the dropdowns, an Instructions sheet and print-ready layouts"
+        ],
+        "deliverables": [
+          "../products-v2/etsy-seller-finance-tracker/etsy-seller-finance-tracker.xlsx"
+        ],
+        "contentsLabel": "The sheets",
+        "contents": [
+          {
+            "name": "Dashboard",
+            "detail": "Reporting-year input, revenue/fees/net profit/margin cards, five insight lines, a 12-month table and a monthly column chart."
+          },
+          {
+            "name": "Orders",
+            "detail": "100 formatted rows: sale date, item, quantity, gross sales, shipping collected and cost, materials cost, offsite-ad flag and status — with four fee lines, total fees, net profit and margin calculated automatically."
+          },
+          {
+            "name": "Fee & Pricing Calculator",
+            "detail": "A single-sale profit tester (price, quantity, shipping, materials, offsite ad), five editable fee assumptions and a five-price ladder with break-even price."
+          },
+          {
+            "name": "Expenses",
+            "detail": "30 operating-expense rows with category dropdown and payment method, plus a 30-row mileage log with an editable mileage rate."
+          },
+          {
+            "name": "Tax Set-aside",
+            "detail": "Quarterly table of orders, revenue, Etsy fees, order costs, operating expenses, mileage deduction, estimated pre-tax profit and set-aside."
+          },
+          {
+            "name": "Products",
+            "detail": "20 formatted rows: product, SKU, status, list price, materials cost per unit, gross margin, estimated fees and net profit per unit."
+          },
+          {
+            "name": "Instructions",
+            "detail": "A five-step getting-started guide, a sheet-by-sheet map, the fee formulas and scope notes."
+          },
+          {
+            "name": "Lists",
+            "detail": "The hidden sheet behind the dropdowns: expense categories, order status, product status, payment methods and Yes/No."
+          }
+        ],
+        "fileSize": "65 KB"
+      },
+      {
+        "slug": "wedding-planner-pack",
+        "title": "Wedding Planner Printable Pack",
+        "subtitle": "A 10-page US Letter printable planner for the budget, guests, vendors, 12-month checklist, day-of timeline, seating and vows — print and write by hand.",
+        "price": 9,
+        "category": "printables",
+        "format": "Printable PDF",
+        "formatLong": "Printable PDF (.pdf) — 10 pages, US Letter",
+        "bytes": 172170,
+        "cover": "covers/wedding-planner-pack.svg",
+        "coverAlt": "Wedding Planner Printable Pack cover — printable PDF, 10 pages, $9",
+        "accent": "#54705a",
+        "accentSoft": "#e3ece4",
+        "facts": [
+          "10 pages",
+          "US Letter",
+          "48-task checklist",
+          "Print at home"
+        ],
+        "description": [
+          "One tidy printed home for the whole wedding: budget overview, guest list, vendor contacts, a 12-month checklist that works back from your date, a day-of timeline, ceremony order, seating chart, vows and notes, and a honeymoon planner.",
+          "Every page is a fill-in form designed to be printed on US Letter paper and written by hand — no app, no login. The 10 pages use a calm sage-and-blush palette with selectable text and embedded fonts so they print the same everywhere. The PDF is not fillable; you print it and write in it."
+        ],
+        "bestFor": "Couples planning a wedding of any size who prefer pen and paper, or want one printed binder for the budget, guests and decisions.",
+        "includes": [
+          "Cover page with space for your names and wedding date",
+          "Budget overview: summary boxes, 15 category rows and money notes",
+          "Guest list: invited / attending / declined / awaiting counters and 20 guest rows with side, RSVP, meal and notes",
+          "Vendor contacts: 8 vendor cards with contact details, deposits, due dates and a booked checkbox",
+          "12-month checklist: 48 tasks across 12 monthly sections, working back from your date",
+          "Day-of timeline: 18 pre-filled moments with time, who and notes columns",
+          "Ceremony order, seating chart (head table, Tables 2–6, floor-plan sketch), vows & notes prompts, and a honeymoon planner"
+        ],
+        "deliverables": [
+          "../products-v2/wedding-planner-pack/wedding-planner-pack.pdf"
+        ],
+        "contentsLabel": "The pages",
+        "contents": [
+          {
+            "name": "1 · Cover",
+            "detail": "Title page with space for your names and wedding date."
+          },
+          {
+            "name": "2 · Budget overview",
+            "detail": "Summary boxes, 15 category rows and money notes."
+          },
+          {
+            "name": "3 · Guest list",
+            "detail": "Invited / attending / declined / awaiting reply counters, plus 20 guest rows with side, RSVP, meal and notes."
+          },
+          {
+            "name": "4 · Vendor contacts",
+            "detail": "8 vendor cards with contact details, deposits, due dates and a booked checkbox."
+          },
+          {
+            "name": "5 · 12-month checklist",
+            "detail": "48 tasks across 12 monthly sections, working back from your date."
+          },
+          {
+            "name": "6 · Day-of timeline",
+            "detail": "18 pre-filled moments with time, who and notes columns."
+          },
+          {
+            "name": "7 · Ceremony order",
+            "detail": "Processional order, ceremony elements, words and readings, music cues."
+          },
+          {
+            "name": "8 · Seating chart",
+            "detail": "Head table, Tables 2–6, table notes, late changes and a floor-plan sketch."
+          },
+          {
+            "name": "9 · Vows & notes",
+            "detail": "Six prompts plus space for notes, readings and toasts."
+          },
+          {
+            "name": "10 · Honeymoon planner",
+            "detail": "Trip budget, booking checklist, day-by-day ideas and packing essentials."
+          }
+        ],
+        "fileSize": "168 KB"
+      },
+      {
+        "slug": "student-semester-planner",
+        "title": "Student Semester Planner",
+        "subtitle": "An 8-page printable term planner — class schedule, assignment tracker, exam planner, weekly study plan and grade tracker — undated, US Letter.",
+        "price": 7,
+        "category": "printables",
+        "format": "Printable PDF",
+        "formatLong": "Printable PDF (.pdf) — 8 pages, US Letter",
+        "bytes": 157237,
+        "cover": "covers/student-semester-planner.svg",
+        "coverAlt": "Student Semester Planner cover — printable PDF, 8 pages, $7",
+        "accent": "#4338ca",
+        "accentSoft": "#e3e4fb",
+        "facts": [
+          "8 pages",
+          "US Letter",
+          "Undated",
+          "18 assignment rows"
+        ],
+        "description": [
+          "A printed place for the whole term: an hour-by-hour class schedule, an assignment tracker, exam prep cards, a weekly study plan, a grade tracker and a notes-and-reading log — instead of five half-used apps.",
+          "The 8 pages are undated and designed to be printed on US Letter paper and written in by hand, with selectable text and embedded fonts. Use one copy per term: the assignment tracker holds 18 rows, the grade tracker 16 assessments, the exam planner 4 exam cards and the weekly study plan 7 days × 3 study blocks. The PDF is not fillable."
+        ],
+        "bestFor": "College and upper-school students who like handwritten planning and want one printed home for classes, deadlines, exams and grades.",
+        "includes": [
+          "Cover with space for your name, term/year, school and a one-word theme for the term",
+          "Semester overview: key-dates table with 10 common milestones, your why and top 3 goals",
+          "Class schedule: hourly week grid 8 AM–6 PM Monday–Saturday, a Sunday block and online/lab/office-hours strip",
+          "Assignment tracker: 18 rows with due date, weight, status and score",
+          "Exam planner: 4 exam cards with topics to review, confidence circles and an exam-day checklist",
+          "Weekly study plan: 7 days × 3 study blocks, weekly focus, top 3 priorities and a reflection box",
+          "Grade tracker: summary boxes, 16 assessment rows and a quick GPA scale",
+          "Notes & reading log: lined notes with cues, a three-line summary and a reading table"
+        ],
+        "deliverables": [
+          "../products-v2/student-semester-planner/student-semester-planner.pdf"
+        ],
+        "contentsLabel": "The pages",
+        "contents": [
+          {
+            "name": "1 · Cover",
+            "detail": "This planner belongs to, term/year, school/program and a one-word theme for the term."
+          },
+          {
+            "name": "2 · Semester overview",
+            "detail": "Term facts, a key-dates table with 10 common milestones, my why and top 3 goals."
+          },
+          {
+            "name": "3 · Class schedule",
+            "detail": "Hourly week grid 8 AM–6 PM Monday–Saturday, a Sunday block and a strip for online, lab and office hours."
+          },
+          {
+            "name": "4 · Assignment tracker",
+            "detail": "18 assignment rows with due date, weight, status and score."
+          },
+          {
+            "name": "5 · Exam planner",
+            "detail": "4 exam cards with topics to review, confidence circles and an exam-day checklist."
+          },
+          {
+            "name": "6 · Weekly study plan",
+            "detail": "7 days × 3 study blocks, weekly focus, top 3 priorities and weekly reflection."
+          },
+          {
+            "name": "7 · Grade tracker",
+            "detail": "Summary boxes, 16 assessment rows and a quick GPA scale."
+          },
+          {
+            "name": "8 · Notes & reading log",
+            "detail": "Lined notes with cues, a summary in three lines and a reading table."
+          }
+        ],
+        "fileSize": "154 KB"
+      },
+      {
+        "slug": "sudoku-puzzles-100",
+        "title": "100 Sudoku Puzzles",
+        "subtitle": "A 53-page printable puzzle book — 30 easy, 40 medium and 30 hard Sudoku, every one checked to have exactly one solution, with full solutions.",
+        "price": 5,
+        "category": "printables",
+        "format": "Printable PDF",
+        "formatLong": "Printable PDF (.pdf) — 53 pages, US Letter",
+        "bytes": 399313,
+        "cover": "covers/sudoku-puzzles-100.svg",
+        "coverAlt": "100 Sudoku Puzzles cover — printable PDF, 53 pages, $5",
+        "accent": "#115e59",
+        "accentSoft": "#dcf3ef",
+        "facts": [
+          "100 puzzles",
+          "53 pages",
+          "Every puzzle unique-solution checked",
+          "Full solutions"
+        ],
+        "description": [
+          "A screen-free puzzle book you can print and work through: 30 easy puzzles (39 given digits each), 40 medium (31–33 givens) and 30 hard (25–29 givens), with a short how-to-play page and complete answers.",
+          "It is checked, not assumed. Each puzzle was built with a uniqueness check during generation, then the printed grids were parsed back out of the PDF, re-solved by an independent solver and confirmed to have exactly one solution that matches the printed answer. All 100 printed solutions were validated too, and no two puzzles or solutions duplicate each other. Answers are grouped four per page, in the same order as the puzzles."
+        ],
+        "bestFor": "Adults who want a printable puzzle book that starts easy and builds to hard, and teachers, tutors or activity coordinators who need 100 ready-made puzzles with answers.",
+        "includes": [
+          "Cover page with the puzzle mix at a glance",
+          "How to play: four short steps, a worked grid, pencil-mark tips, the difficulty guide and where answers start",
+          "Easy puzzles 1–30 on pages 3–10, with 39 given digits each",
+          "Medium puzzles 31–70 on pages 11–20, with 31–33 given digits each",
+          "Hard puzzles 71–100 on pages 21–28, with 25–29 given digits each",
+          "Solutions for puzzles 1–100 on pages 29–53, four per page, grouped in the same order",
+          "US Letter format with embedded fonts; printable and not interactive"
+        ],
+        "deliverables": [
+          "../products-v2/sudoku-puzzles-100/sudoku-puzzles-100.pdf"
+        ],
+        "contentsLabel": "What's inside",
+        "contents": [
+          {
+            "name": "Cover",
+            "detail": "Page 1 — title page with the puzzle mix at a glance."
+          },
+          {
+            "name": "How to play",
+            "detail": "Page 2 — four steps, a worked grid, pencil-mark tips and the difficulty guide."
+          },
+          {
+            "name": "Easy · 1–30",
+            "detail": "Pages 3–10 — 30 puzzles with 39 given digits each."
+          },
+          {
+            "name": "Medium · 31–70",
+            "detail": "Pages 11–20 — 40 puzzles with 31–33 given digits each."
+          },
+          {
+            "name": "Hard · 71–100",
+            "detail": "Pages 21–28 — 30 puzzles with 25–29 given digits each."
+          },
+          {
+            "name": "Solutions",
+            "detail": "Pages 29–53 — answers to all 100 puzzles, four per page, in puzzle order."
+          }
+        ],
+        "fileSize": "390 KB"
       }
     ]
   };
@@ -625,6 +1153,27 @@
         "checkoutUrl": ""
       },
       "everything-bundle": {
+        "checkoutUrl": ""
+      },
+      "writer-studio-vault": {
+        "checkoutUrl": ""
+      },
+      "student-life-os-vault": {
+        "checkoutUrl": ""
+      },
+      "wedding-budget-tracker": {
+        "checkoutUrl": ""
+      },
+      "etsy-seller-finance-tracker": {
+        "checkoutUrl": ""
+      },
+      "wedding-planner-pack": {
+        "checkoutUrl": ""
+      },
+      "student-semester-planner": {
+        "checkoutUrl": ""
+      },
+      "sudoku-puzzles-100": {
         "checkoutUrl": ""
       }
     }
