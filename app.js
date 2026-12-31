@@ -1197,6 +1197,269 @@
         "fileSize": "655 KB"
       },
       {
+        "slug": "teacher-classroom-pack",
+        "title": "Teacher Classroom Organization Pack",
+        "subtitle": "Calm, ready-to-print tools for the school year: substitute sheet, weekly lesson plan grid, seating chart, roster, logs, passes, coupons, labels and more.",
+        "price": 8,
+        "category": "printables",
+        "format": "Printable PDF",
+        "formatLong": "Printable PDF (.pdf) — 18 pages, US Letter",
+        "bytes": 173918,
+        "cover": "covers/teacher-classroom-pack.svg",
+        "coverAlt": "Teacher Classroom Organization Pack cover — printable PDF, 18 pages, $8",
+        "accent": "#1f6f78",
+        "accentSoft": "#dceff1",
+        "facts": [
+          "18 pages",
+          "16 ready-to-use tools",
+          "US Letter",
+          "Print & reprint"
+        ],
+        "description": [
+          "An 18-page printable PDF that puts the pages you reach for every week into one calm, matching set: a substitute teacher info sheet, a Monday-to-Friday lesson plan grid with four blocks a day, a 25-desk seating chart, a 22-row class roster and contact log, parent communication and behaviour logs, and a supply and loan tracker.",
+          "Print-and-cut pages cover six hall passes, eight reward coupons and ten desk and name labels. Planning sheets add a small-group rotation planner, meeting and PD notes, a 12-month birthday chart, four morning starter half-sheets and a nine-task early finisher choice board. Near-black ink with one soft teal accent on white, US Letter, printable and not a typed fillable form."
+        ],
+        "bestFor": "K-8 teachers, new teachers and student teachers building a first substitute folder or desk binder, subs who want a clean info sheet to leave, and homeschool co-op or club leaders running weekly sessions.",
+        "includes": [
+          "Substitute teacher info sheet — daily schedule, before you leave, need to know, who to ask and notes for the sub",
+          "Weekly lesson plan grid (Mon–Fri, four blocks a day, this week's focus, prep and reminders, closing circle)",
+          "Seating chart with 25 numbered desk spaces, and a class roster and contact log with 22 student rows",
+          "Parent communication log (14 rows) and behaviour and incident log (12 rows) with a method key and follow-up columns",
+          "A page of six hall passes, eight reward coupons and ten desk and name labels, each with a dashed cut line",
+          "Small-group rotation planner, meeting and PD notes, 12-month birthday chart and supply and loan tracker",
+          "Four morning starter half-sheets and a nine-task early finisher choice board",
+          "How-to-use page with six setup steps and a what-to-print-first table; US Letter (8.5 × 11 in), 18 pages, embedded fonts"
+        ],
+        "deliverables": [
+          "../products-v2/teacher-classroom-pack/teacher-classroom-pack.pdf"
+        ],
+        "contentsLabel": "What's inside",
+        "contents": [
+          {
+            "name": "Cover & how to use",
+            "detail": "Pages 1–2 — six setup steps, tips and a print-first table."
+          },
+          {
+            "name": "The four core pages",
+            "detail": "Pages 3–6 — substitute info sheet, weekly lesson plan grid, seating chart (25 desks), class roster (22 rows)."
+          },
+          {
+            "name": "Logs",
+            "detail": "Pages 7–8 — parent communication log (14 rows) and behaviour and incident log (12 rows)."
+          },
+          {
+            "name": "Print & cut",
+            "detail": "Pages 9–11 — six hall passes, eight reward coupons, ten desk and name labels."
+          },
+          {
+            "name": "Planning sheets",
+            "detail": "Pages 12–15 — small-group rotation planner, meeting and PD notes, 12-month birthday chart, supply and loan tracker."
+          },
+          {
+            "name": "Extra minutes",
+            "detail": "Pages 16–18 — four morning starter half-sheets and a nine-task early finisher choice board."
+          }
+        ],
+        "fileSize": "170 KB"
+      },
+      {
+        "slug": "botanical-coloring-book",
+        "title": "Botanical Coloring Book",
+        "subtitle": "Thirty original botanical plates to color — mandalas, wreaths, potted plants, bouquets, single blooms, butterflies, mushrooms, ferns and frames — one design per page.",
+        "price": 5,
+        "category": "printables",
+        "format": "Printable PDF",
+        "formatLong": "Printable PDF (.pdf) — 33 pages, US Letter",
+        "bytes": 528696,
+        "cover": "covers/botanical-coloring-book.svg",
+        "coverAlt": "Botanical Coloring Book cover — printable PDF, 33 pages, $5",
+        "accent": "#4f7a5a",
+        "accentSoft": "#e3f0e5",
+        "facts": [
+          "30 original plates",
+          "33 pages",
+          "One design per page",
+          "Vector line art"
+        ],
+        "description": [
+          "Thirty original line-art plates to color, each alone on a single-sided US Letter page: four mandalas, three wreaths, potted and hanging plants, a mason-jar wildflower bouquet, single blooms, leaf studies, three butterfly designs, two mushroom scenes, three ready-to-frame borders, succulents and a page of bees with blossoms. Every plate is drawn as clean vector line art — confident outlines, finer inner detail and nothing filled in solid black.",
+          "The book opens with a how-to page and a complete contents list of all 30 plates, and closes with a Color Test & Notes page with 12 swatch boxes and 6 note lines for trying pens and planning palettes. Near-black outlines on white, ink-conscious pages, US Letter, 33 pages — printable at home and not interactive."
+        ],
+        "bestFor": "Adults and teens who unwind with colored pencils or fine-liners, plant and garden lovers, teachers and carers looking for calm screen-free pages, and anyone putting together a small printable gift with a new set of pencils.",
+        "includes": [
+          "30 original botanical plates, one per page: 4 mandalas, 3 wreaths, 3 potted and hanging plants, 2 bouquets, 4 single blooms, a wildflower row, 3 leaf studies, 3 butterfly designs, 2 mushroom scenes, 3 frames, succulents and cacti, and bees with blossoms",
+          "Single-sided pages — one design per print, so the reverse side is never spoiled; print any page again for a second palette",
+          "How-to-use page with five ways to get more from the book and a full contents list of all 30 plates",
+          "Color Test & Notes page at the back with 12 swatch boxes and 6 note lines",
+          "Bold to fine detail for every mood — start with the large shapes, then work inward to the fine veins, seeds and dots",
+          "Clean vector line art with no solid black fills and no photographs or stock images anywhere in the file",
+          "Near-black outlines on white, captions showing plate number, title and book name; US Letter (8.5 × 11 in), 33 pages, embedded fonts"
+        ],
+        "deliverables": [
+          "../products-v2/botanical-coloring-book/botanical-coloring-book.pdf"
+        ],
+        "contentsLabel": "What's inside",
+        "contents": [
+          {
+            "name": "Cover & how to use",
+            "detail": "Pages 1–2 — five ways to get more from the book and the full contents list."
+          },
+          {
+            "name": "Mandalas & wreaths",
+            "detail": "Pages 3–9 — plates 01–07: four mandalas and three wreaths."
+          },
+          {
+            "name": "Plants & bouquets",
+            "detail": "Pages 10–14 — plates 08–12: potted and hanging plants, wildflower bouquet, rose and peony bouquet."
+          },
+          {
+            "name": "Blooms & leaves",
+            "detail": "Pages 15–22 — plates 13–20: peony, sunflower, garden rose, water lily, wildflower row, tropical and falling leaves, leaf pattern."
+          },
+          {
+            "name": "Butterflies, mushrooms & frames",
+            "detail": "Pages 23–30 — plates 21–28: three butterfly designs, two mushroom scenes, three borders to frame."
+          },
+          {
+            "name": "Succulents, bees & notes",
+            "detail": "Pages 31–33 — plates 29–30 plus the Color Test & Notes page."
+          }
+        ],
+        "fileSize": "516 KB"
+      },
+      {
+        "slug": "family-emergency-binder",
+        "title": "Family Emergency Binder & Home Safety Planner",
+        "subtitle": "One calm, printable place for your household's emergency contacts, medical and insurance records, evacuation plan, important documents and 72-hour kit.",
+        "price": 9,
+        "category": "printables",
+        "format": "Printable PDF",
+        "formatLong": "Printable PDF (.pdf) — 16 pages, US Letter",
+        "bytes": 181454,
+        "cover": "covers/family-emergency-binder.svg",
+        "coverAlt": "Family Emergency Binder & Home Safety Planner cover — printable PDF, 16 pages, $9",
+        "accent": "#a3462b",
+        "accentSoft": "#fbe4d6",
+        "facts": [
+          "16 pages",
+          "ICE & medical records",
+          "Floor-plan evacuation grid",
+          "72-hour kit checklist"
+        ],
+        "description": [
+          "When something goes wrong, the last thing you need is to search three drawers and four phones for a policy number, an allergy list or the name of the neighbour with a spare key. This 16-page printable binder puts the practical details of running a household in one calm, well-organised pack: two ICE contact cards, three household member profiles, a ten-row insurance summary, a medical and medication table, utilities and service providers, a home safety checklist and an 18-row important documents checklist.",
+          "A floor-plan grid helps you sketch escape routes, two ways out and a meeting point; four cut-out wallet emergency cards fit in a purse or wallet; a 72-hour kit checklist covers water, food, health, documents, tools, family and the car; and an annual review log and continuity page let someone else step in if needed. The pages never ask for passwords, PINs or alarm codes — they point you to a password manager instead. One muted teal accent on warm off-white, US Letter, printable and not a typed fillable form."
+        ],
+        "bestFor": "Couples, families, single parents, renters and homeowners who want key household information in one dependable place — and adult children helping to organise care for ageing parents.",
+        "includes": [
+          "Emergency contacts (ICE) page — two ICE contact cards, local and helpline numbers, quick family and medical contacts",
+          "Household members — three detailed profile cards per page (print again for more)",
+          "Insurance policies summary (ten policy rows, health plan quick facts, claim checklist) and medical information page with allergies, conditions, doctors, pharmacy and nine medication rows",
+          "Utilities and service providers log (eleven rows) with a clear reminder never to store passwords, PINs or alarm codes in the binder",
+          "Home safety and evacuation plan — floor-plan sketch grid, meeting point, two ways out, drill dates and utility shut-offs — plus a twice-yearly home safety checklist",
+          "Important documents checklist (18 rows), childcare/school/work contacts, neighbours and local helpers",
+          "72-hour kit checklist (six cards), four wallet-sized cut-out emergency cards, a six-year annual review log and a continuity page for whoever steps in",
+          "How-to-use page with a first-30-minutes checklist; US Letter (8.5 × 11 in), 16 pages, embedded fonts; not legal, financial or medical advice"
+        ],
+        "deliverables": [
+          "../products-v2/family-emergency-binder/Family-Emergency-Binder.pdf"
+        ],
+        "contentsLabel": "What's inside",
+        "contents": [
+          {
+            "name": "Cover & how to use",
+            "detail": "Pages 1–2 — gather, fill in, review, a first-30-minutes checklist and contents."
+          },
+          {
+            "name": "ICE contacts & household members",
+            "detail": "Pages 3–4 — two ICE contact cards, helpline numbers and three household member profiles."
+          },
+          {
+            "name": "Insurance & medical",
+            "detail": "Pages 5–6 — policy summary (10 rows), medical conditions, allergies and a nine-row medication table."
+          },
+          {
+            "name": "Utilities & evacuation",
+            "detail": "Pages 7–9 — service providers, floor-plan grid, meeting point, two ways out and the home safety checklist."
+          },
+          {
+            "name": "Documents, school, work & helpers",
+            "detail": "Pages 10–12 — 18-row documents checklist, childcare/school/work cards, neighbours and local helpers."
+          },
+          {
+            "name": "Kit, cards, review & continuity",
+            "detail": "Pages 13–16 — 72-hour kit checklist, four wallet cards, annual review log and the continuity page."
+          }
+        ],
+        "fileSize": "177 KB"
+      },
+      {
+        "slug": "pet-care-planner",
+        "title": "Pet Care Planner & Records Pack",
+        "subtitle": "A calm, printable care binder for one pet — profile, feeding, medicines, vaccinations, vet visits, weight, sitter notes, emergency plan, budget, grooming and training in one place.",
+        "price": 7,
+        "category": "printables",
+        "format": "Printable PDF",
+        "formatLong": "Printable PDF (.pdf) — 14 pages, US Letter",
+        "bytes": 169571,
+        "cover": "covers/pet-care-planner.svg",
+        "coverAlt": "Pet Care Planner & Records Pack cover — printable PDF, 14 pages, $7",
+        "accent": "#a85a2e",
+        "accentSoft": "#fbe6d2",
+        "facts": [
+          "14 pages",
+          "One pet per pack",
+          "Vet, vaccine & meds records",
+          "Sitter instructions"
+        ],
+        "description": [
+          "Whether you share your home with a dog, cat, rabbit, bird or reptile, daily care is easier when the important details live in one place. This 14-page printable binder is written for one pet: profile and microchip details, a daily feeding and water schedule with a seven-day tracker, a medication and treatment log with a weekly tick grid, a twelve-row vaccination and deworming record, a vet visit log, and a weight chart with a weigh-in log.",
+          "A sitter/handler instructions page captures the little things only you know — the words your pet understands, the treat limit, the safe spot during thunderstorms — and an emergency page has room for your vet, a 24-hour clinic and your chosen poison helpline. A monthly budget and expense log keeps costs visible, and the grooming, training and favourites pages round out the pack. Print it again for each additional pet. One warm rust accent on off-white, US Letter, printable and not a typed fillable form."
+        ],
+        "bestFor": "Pet owners who want a simple paper record for a dog, cat, small animal, bird or reptile — first-time owners, multi-pet homes (one pack per pet), foster carers, and anyone caring for an ageing pet with regular medicines or vet visits.",
+        "includes": [
+          "Pet profile with photo space, microchip and ID details, food, allergies, handling notes and vet/ID cards",
+          "Daily feeding and water schedule with a meal plan, food rules and a seven-day tracker",
+          "Medication and treatment log — parasite prevention, an eleven-row medicine table and a weekly dose grid",
+          "Vaccination and deworming record (12 rows, batch, due date, reminder boxes) and an eight-row vet visit log",
+          "Weight tracker with a blank grid to plot weight and an eleven-row weigh-in log",
+          "Sitter/handler instructions page and an emergency page (regular vet, 24-hour clinic, poison helpline card, lost-pet fields, spending limit, pet go-bag)",
+          "Monthly pet budget and expense log, twelve-row grooming log, training log with a sixteen-skill milestone checklist, and a favourites, toys and routines page",
+          "How-to-use page with a first-things checklist; US Letter (8.5 × 11 in), 14 pages, embedded fonts; a record-keeping tool, not veterinary advice"
+        ],
+        "deliverables": [
+          "../products-v2/pet-care-planner/Pet-Care-Planner.pdf"
+        ],
+        "contentsLabel": "What's inside",
+        "contents": [
+          {
+            "name": "Cover & how to use",
+            "detail": "Pages 1–2 — three-step guide, first-things checklist and contents."
+          },
+          {
+            "name": "Profile & feeding",
+            "detail": "Pages 3–4 — one-pet profile, daily feeding and water schedule, seven-day tracker."
+          },
+          {
+            "name": "Health records",
+            "detail": "Pages 5–8 — medication log, vaccination and deworming record, vet visit log, weight chart and weigh-in log."
+          },
+          {
+            "name": "Sitter & emergency",
+            "detail": "Pages 9–10 — sitter/handler instructions, vet, 24-hour clinic and poison helpline cards, lost-pet and go-bag fields."
+          },
+          {
+            "name": "Budget & grooming",
+            "detail": "Pages 11–12 — monthly budget and expense log, grooming and hygiene log."
+          },
+          {
+            "name": "Training & favourites",
+            "detail": "Pages 13–14 — training goals, ten-row log, sixteen-skill milestone checklist, favourites, toys and routines."
+          }
+        ],
+        "fileSize": "166 KB"
+      },
+      {
         "slug": "everything-bundle",
         "title": "Everything Bundle",
         "subtitle": "All seven Solo Desk Kit products — every tracker, vault, planner and icon pack — for $29.",
@@ -1830,6 +2093,18 @@
         "checkoutUrl": ""
       },
       "word-search-puzzles-100": {
+        "checkoutUrl": ""
+      },
+      "teacher-classroom-pack": {
+        "checkoutUrl": ""
+      },
+      "botanical-coloring-book": {
+        "checkoutUrl": ""
+      },
+      "family-emergency-binder": {
+        "checkoutUrl": ""
+      },
+      "pet-care-planner": {
         "checkoutUrl": ""
       },
       "everything-bundle": {
