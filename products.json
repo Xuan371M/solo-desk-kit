@@ -815,6 +815,95 @@
       "fileSize": "186 KB"
     },
     {
+      "slug": "hyperlinked-tablet-planner",
+      "title": "Undated Digital Planner for GoodNotes, Notability & Xodo",
+      "subtitle": "A calm terracotta-toned yearly planner PDF with 34 undated landscape pages and 438 real internal links — tabs on every page, reusable every year.",
+      "price": 12,
+      "category": "printables",
+      "format": "Hyperlinked PDF",
+      "formatLong": "Hyperlinked PDF (.pdf) — 34 pages, A4 landscape",
+      "bytes": 588227,
+      "cover": "covers/hyperlinked-tablet-planner.svg",
+      "coverAlt": "Undated Digital Planner for GoodNotes, Notability & Xodo cover — 34 hyperlinked pages, $12",
+      "accent": "#b4532a",
+      "accentSoft": "#f6e4d8",
+      "facts": [
+        "34 pages",
+        "438 internal links",
+        "Undated",
+        "A4 landscape"
+      ],
+      "description": [
+        "A calm, undated digital planner with enough structure to keep the big picture in view and enough white space to actually use on a busy Tuesday. Warm terracotta, sand, cream and olive pages hold a year overview, months, weeks, days, goals, habits, self-care, meals, finances and notes — written on with a stylus rather than typed.",
+        "Eleven right-edge tabs (Home, Year, Month, Week, Day, Goals, Habits, Self-care, Meals, Finance, Notes) sit on every page, including the cover and index, and a clickable page-number marker on every page returns you to the index. Nothing is dated, so you can start any day and reuse it next year. It is a finished PDF with real internal links, not a blank template or a text-editable file; links were validated at PDF level, not inside each app."
+      ],
+      "bestFor": "GoodNotes, Notability and Xodo users — students, freelancers, small-business owners and busy households — who want a complete, good-looking planner PDF without building one from scratch.",
+      "includes": [
+        "Cover (\"A year, your way\") and an index page with eleven section cards plus ten quick links to the most-used pages",
+        "Home dashboard, year-at-a-glance with twelve mini-calendars, and a year compass page",
+        "Month at a glance, monthly goals and a monthly reset & reflection page",
+        "Weekly spread and weekly reset; daily page, daily focus and daily reflection",
+        "Goal map and 90-day goal planner; 31-day habit tracker (10 habits) and habit builder",
+        "Self-care pages (sleep & wind-down, self-care menu, mood & energy check-in) and meal planner with grocery list",
+        "Monthly budget, savings & sinking funds, bills & subscriptions, Cornell and lined notes, brain dump, contacts, four dot-grid pages and project notes"
+      ],
+      "deliverables": [
+        "../products-v2/hyperlinked-tablet-planner/hyperlinked-tablet-planner.pdf"
+      ],
+      "contentsLabel": "The sections",
+      "contents": [
+        {
+          "name": "Start · pages 1–2",
+          "detail": "Cover with an \"Open the planner\" button, then the index: eleven section cards and ten quick links."
+        },
+        {
+          "name": "Home · page 3",
+          "detail": "\"Good morning, you\" dashboard: today's focus, energy and water, gratitude, a gentle day plan, jump-back-in shortcuts and a don't-forget list."
+        },
+        {
+          "name": "Year · pages 4–5",
+          "detail": "Year at a glance with twelve empty mini-calendars, and a year compass page for your word, intentions and what matters most."
+        },
+        {
+          "name": "Month · pages 6–8",
+          "detail": "Undated monthly calendar grid, monthly goals with room to break each one down, and a monthly reset & reflection page."
+        },
+        {
+          "name": "Week · pages 9–10",
+          "detail": "Undated seven-day spread with a main focus, three priorities and little wins, plus a ten-minute weekly reset."
+        },
+        {
+          "name": "Day · pages 11–13",
+          "detail": "Daily page, daily focus with a time-blocked day, and a daily reflection page."
+        },
+        {
+          "name": "Goals · pages 14–15",
+          "detail": "Goal map (why, milestones, obstacles, support, next actions) and a 90-day planner for up to three goals."
+        },
+        {
+          "name": "Habits · pages 16–17",
+          "detail": "31-day monthly habit tracker for up to ten habits, and a habit builder around cue, routine and reward."
+        },
+        {
+          "name": "Self-care · pages 18–20",
+          "detail": "Seven-night sleep record and wind-down menu, a self-care menu, and a mood & energy check-in."
+        },
+        {
+          "name": "Meals · pages 21–22",
+          "detail": "Weekly meal planner with a categorised grocery list, plus pantry, go-to meals, use-it-up and prep pages."
+        },
+        {
+          "name": "Finance · pages 23–25",
+          "detail": "Monthly budget, savings goals and sinking funds with a debt payoff tracker, and bills & subscriptions."
+        },
+        {
+          "name": "Notes · pages 26–34",
+          "detail": "Cornell notes, lined notes, brain dump, contacts, four dot-grid pages and a project notes page."
+        }
+      ],
+      "fileSize": "574 KB"
+    },
+    {
       "slug": "everything-bundle",
       "title": "Everything Bundle",
       "subtitle": "All seven Solo Desk Kit products — every tracker, vault, planner and icon pack — for $29.",
