@@ -1751,6 +1751,169 @@
       "fileSize": "70 KB"
     },
     {
+      "slug": "garden-planner-journal",
+      "title": "Garden Planner & Planting Journal",
+      "subtitle": "A 16-page printable garden planner and journal — garden overview, a 12 × 8 layout grid, a blank 12-month planting calendar for seven crop groups, and logs for seeds, sowing, watering, pests, harvests, preserving, seasonal tasks, budget, seed saving and next season.",
+      "price": 7,
+      "category": "printables",
+      "format": "Printable PDF",
+      "formatLong": "Printable PDF — 16 pages, US Letter (8.5 × 11 in)",
+      "bytes": 154183,
+      "cover": "covers/garden-planner-journal.svg",
+      "coverAlt": "Garden Planner & Planting Journal cover — printable PDF, 16 pages, $7",
+      "accent": "#3f6b3a",
+      "accentSoft": "#e2efe0",
+      "facts": [
+        "16 pages",
+        "US Letter",
+        "12-month planting calendar",
+        "12 × 8 layout grid",
+        "32 seasonal tasks"
+      ],
+      "description": [
+        "The Garden Planner & Planting Journal is a 16-page printable pack for planning a growing season and keeping a useful record of what actually happened in the garden. It opens with the big picture — your space, beds, sun, water and frost dates — then gives each part of the season its own page: seeds, sowing, watering, pests and weather, harvests, preserving, seasonal jobs, spending, seed saving, a season review and next season’s plan.",
+        "The planting calendar is a blank 12-month grid for seven common crop groups — salad leaves, radish and beets, carrots, peas and beans, tomatoes, peppers and chillies and herbs — each with sowing, transplanting and harvesting rows to shade for your own climate and frost dates. A 12 × 8 layout grid sketches beds, paths, pots and doors, and the reusable log pages cover a 16-row seed inventory, a 15-row sowing log, a weekly watering tracker, a pest and weather log, a 16-row harvest log, a preserving log, 32 seasonal tasks, a budget and receipts log, a seed-saving log and a wish list. One deep green accent with Georgia headings on warm off-white pages; print at 100% (“actual size”) on US Letter."
+      ],
+      "bestFor": "Home gardeners, allotment and community gardeners, and anyone growing in raised beds or containers who wants a calm paper record instead of scattered notes and seed packets — first-season growers who want a clear structure to follow, and experienced gardeners who like to compare varieties, timing and harvests from one year to the next. The planting calendar is blank and anchored to your own frost dates, so the journal is not tied to a particular country, hardiness zone or growing region.",
+      "includes": [
+        "16 pages covering the full growing season, from first plan to final notes",
+        "Blank 12-month planting calendar for seven crop groups, built around your own frost dates",
+        "12 × 8 layout grid for sketching beds, paths, pots and doors, with a key and sun, shade and water notes",
+        "16-row seed inventory, 15-row sowing log, 12-row weekly watering tracker and pest, disease and weather log",
+        "16-row harvest log, 14-row preserving and storage log, 14-row budget and receipts log, seed-saving log and wish list",
+        "32 seasonal tasks across spring, summer, autumn and winter cards, plus a season review and next-season rotation plan",
+        "Reusable log pages — print extra copies of any sheet whenever you need more rows"
+      ],
+      "deliverables": [
+        "../products-v2/garden-planner-journal/garden-planner-journal.pdf"
+      ],
+      "contentsLabel": "What's inside",
+      "contents": [
+        {
+          "name": "Cover & how to use",
+          "detail": "Three-step getting-started guide, a “fill these in first” checklist, four short notes on using the journal and the full contents."
+        },
+        {
+          "name": "Garden overview & layout grid",
+          "detail": "Hardiness zone or climate, average last and first frost dates, seven bed and zone lines, season goals and a before-you-plant checklist, plus a 12 × 8 grid for sketching beds, paths, pots and doors with a key."
+        },
+        {
+          "name": "Planting calendar",
+          "detail": "A blank 12-month grid for seven crop groups (salad leaves, radish & beets, carrots, peas & beans, tomatoes, peppers & chillies, herbs) with sowing, transplanting and harvesting rows."
+        },
+        {
+          "name": "Seed & plant inventory",
+          "detail": "A 16-row table for variety, type, source, year, sow-by date, quantity, germination and notes, with seed storage reminders."
+        },
+        {
+          "name": "Sowing & transplant log",
+          "detail": "A 15-row log for date, variety, bed, rows or pots, germination date and percentage, moved-out date and notes."
+        },
+        {
+          "name": "Watering & feeding tracker",
+          "detail": "A 12-row weekly log with day cells, feed and notes columns, a six-code watering key and next-week prompts."
+        },
+        {
+          "name": "Pest, disease & weather log",
+          "detail": "A 12-row log for date, crop or plant, problem or weather, signs seen, action taken and follow-up, with watch-for notes and a weather-events section."
+        },
+        {
+          "name": "Harvest & preserving logs",
+          "detail": "A 16-row harvest table with a season tally, and a 14-row preserving and storage log with a method key and storage reminders."
+        },
+        {
+          "name": "Seasonal tasks, budget & seed saving",
+          "detail": "32 seasonal jobs across four cards plus four of your own, a 14-row spending and receipts log with a budget check, and a nine-row seed-saving log with a ten-row wish list."
+        },
+        {
+          "name": "Season review & next-season plan",
+          "detail": "What worked, what to change, top three lessons, a four-bed rotation plan, top five crops for next season, a seed-order reminder and dates to remember."
+        }
+      ],
+      "fileSize": "151 KB"
+    },
+    {
+      "slug": "caregiver-medical-binder",
+      "title": "Caregiver Medical Binder & Medication Log",
+      "subtitle": "An 18-page printable caregiver binder — care recipient profile, emergency contacts, care team, insurance and pharmacy, reusable medication lists, a 31-day medication administration log, appointments, visit notes, vitals, daily care, home safety, supplies, tests and a documents index.",
+      "price": 8,
+      "category": "printables",
+      "format": "Printable PDF",
+      "formatLong": "Printable PDF — 18 pages, US Letter (8.5 × 11 in)",
+      "bytes": 186204,
+      "cover": "covers/caregiver-medical-binder.svg",
+      "coverAlt": "Caregiver Medical Binder & Medication Log cover — printable PDF, 18 pages, $8",
+      "accent": "#7a3e5d",
+      "accentSoft": "#f4e2ec",
+      "facts": [
+        "18 pages",
+        "US Letter",
+        "2 medication list sheets",
+        "31-day medication log",
+        "No sensitive fields"
+      ],
+      "description": [
+        "The Caregiver Medical Binder & Medication Log is an 18-page printable binder for the practical side of caring. It keeps the details a doctor, pharmacist, hospital or relief carer may ask for in one calm, portable place, together with the daily notes that make handovers easier at home, at a visit or at short notice. Nothing is typed into a database: you print the pages you need and fill them in by hand, or annotate them on a tablet.",
+        "Start with the care recipient profile, emergency contacts, doctors and care team, and insurance and pharmacy pages. The medication section has two identical 14-row medication list sheets and a reusable 31-day administration grid for up to four medicines, one month per copy. Around them sit a 14-row appointment planner, doctor visit notes with six question lines, a 16-row vitals and symptom log and a reusable 13-row daily care log — plus a 26-check home safety checklist, an 11-row equipment log, a 12-row tests tracker, a 12-row index of important documents and a respite and notes page. Privacy is built in by omission: there are deliberately no fields for passwords, PINs, Social Security numbers or full card numbers. One plum accent with Georgia headings on warm off-white pages; print at 100% (“actual size”) on US Letter."
+      ],
+      "bestFor": "Family carers, partners, adult children, friends and neighbours supporting someone at home, and anyone helping to coordinate medicines, appointments and daily care. It can also be used by a private care team as a shared handover record, provided personal details are shared only with people who need to know. It is a record-keeping aid, not a medical or legal document, and is designed to sit alongside — not replace — official records, pharmacy labels and professional advice.",
+      "includes": [
+        "18 pages covering care details, medicines, visits, daily records, safety, supplies and support",
+        "Two reusable 14-row medication list sheets and a reusable 31-day administration log for up to four medicines",
+        "14-row appointment planner, doctor visit notes with question lines, 16-row vitals log and reusable 13-row daily care log",
+        "Home safety checklist (26 checks), 11-row equipment log, 10-item supplies checklist, 12-row tests tracker and 12-row documents index",
+        "Respite, support and notes page, plus a how-to-use guide and privacy notes",
+        "Deliberately no fields for passwords, PINs, SSNs or full card numbers — and reusable pages can be printed again whenever needed"
+      ],
+      "deliverables": [
+        "../products-v2/caregiver-medical-binder/caregiver-medical-binder.pdf"
+      ],
+      "contentsLabel": "What's inside",
+      "contents": [
+        {
+          "name": "Cover & how to use",
+          "detail": "Three-step getting-started guide, a “fill these in first” checklist, notes on making it portable, record versus advice and privacy, and the full contents."
+        },
+        {
+          "name": "Care recipient profile",
+          "detail": "About card, communication and comfort card, diagnoses and allergies (five lines each) and care preferences."
+        },
+        {
+          "name": "Emergency contacts, care team & insurance",
+          "detail": "12-row emergency contact table with a “who to call first” card, 14-row care team table, insurance and pharmacy details and a five-question “what to ask when you call” checklist."
+        },
+        {
+          "name": "Medication list (2 sheets)",
+          "detail": "Two identical reusable 14-row tables: medicine and strength, dose, reason, times to take, prescriber, start, stop, notes and special instructions."
+        },
+        {
+          "name": "Medication administration log",
+          "detail": "A reusable 31-day grid for up to four medicines — one month per copy — to mark doses given and note anything missed, refused or vomited."
+        },
+        {
+          "name": "Appointments & doctor visit notes",
+          "detail": "A 14-row appointment planner with before- and after-visit checklists, and visit notes with six numbered question lines, symptom lines and follow-up fields."
+        },
+        {
+          "name": "Vitals & daily care logs",
+          "detail": "A 16-row vitals and symptom table (blood pressure, pulse, temperature, oxygen, weight) and a reusable 13-row daily care log for meals, fluids, mood, sleep, mobility and personal care."
+        },
+        {
+          "name": "Home safety & equipment",
+          "detail": "A 26-check home safety checklist across four cards, an 11-row equipment log and a 10-item supplies checklist with par-level lines."
+        },
+        {
+          "name": "Tests & important documents index",
+          "detail": "A 12-row tests, procedures and results tracker and a 12-row index of important documents — where the original is kept and who holds a copy."
+        },
+        {
+          "name": "Respite, support & notes",
+          "detail": "Respite and support services, community and transport, support organisations, notes and ideas, and a note for the carer."
+        }
+      ],
+      "fileSize": "182 KB"
+    },
+    {
       "slug": "everything-bundle",
       "title": "Everything Bundle",
       "subtitle": "All seven Solo Desk Kit products — every tracker, vault, planner and icon pack — for $29.",
