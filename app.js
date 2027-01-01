@@ -2682,112 +2682,112 @@
     ]
   };
   const FALLBACK_LINKS = {
-    "note": "Paste each product's checkout URL (https://...) to activate its Buy button. Leave an empty string to keep the 'Checkout link not configured yet' state. If you open the site via file:// after editing this file, also run: node build-embed.mjs",
+    "note": "Each product's checkout URL (Stripe-hosted payment link). Checkout is live: after payment Stripe shows the download link and ZIP password on its confirmation page and in the receipt email. Opened over http(s), the site reads this file directly; build-embed.mjs copies it into app.js for file:// use.",
     "links": {
       "freelance-income-tax-tracker": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/5kQfZi73j4R7eRSgMw3ZK02"
       },
       "home-inventory-tracker": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/7sYaEY3R74R739absc3ZK03"
       },
       "client-project-tracker": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/fZu14o9brbfvcJKao83ZK04"
       },
       "obsidian-life-os": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/eVqfZibjzfvL4de0Ny3ZK05"
       },
       "travel-planner-pack": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/6oU00k2N3bfv39a1RC3ZK06"
       },
       "budget-debt-payoff-pack": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/3cI28sgDT1EV9xyeEo3ZK07"
       },
       "minimal-ui-icons": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/9B6bJ29br0AR4degMw3ZK08"
       },
       "adhd-home-cleaning-pack": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/7sY00kcnDabr4decwg3ZK0a"
       },
       "moving-planner-workbook": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/4gMbJ2cnDerH4de53O3ZK0b"
       },
       "baby-first-year-tracker": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/6oU7sMevL4R7cJKgMw3ZK0c"
       },
       "hyperlinked-tablet-planner": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/fZu5kEgDT5Vb6lmgMw3ZK0d"
       },
       "paycheck-budget-tracker": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/bJecN64VberH4debsc3ZK0e"
       },
       "job-application-tracker": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/aFa8wQdrH5Vb4de8g03ZK0f"
       },
       "maze-puzzles-100": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/3cI28s3R783j4deao83ZK0g"
       },
       "word-search-puzzles-100": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/eVqaEY0EVgzP256dAk3ZK0h"
       },
       "teacher-classroom-pack": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/fZucN687ncjzbFG0Ny3ZK0i"
       },
       "botanical-coloring-book": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/8x2dRa1IZbfv9xy8g03ZK0j"
       },
       "family-emergency-binder": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/7sYaEY3R7cjzh00bsc3ZK0k"
       },
       "pet-care-planner": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/eVqdRa4VbfvLh00bsc3ZK0l"
       },
       "short-term-rental-host-tracker": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/dRm6oIfzP2IZaBCbsc3ZK0m"
       },
       "meal-planner-grocery-pack": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/00w00k5Zf97n7pqao83ZK0n"
       },
       "home-inventory-records": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/9B64gA0EVabraBCbsc3ZK0o"
       },
       "teacher-gradebook-tracker": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/8x25kEafv6Zf9xydAk3ZK0p"
       },
       "garden-planner-journal": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/bJe3cw3R7cjzfVW9k43ZK0q"
       },
       "caregiver-medical-binder": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/eVq8wQevLfvLaBCeEo3ZK0r"
       },
       "home-renovation-planner": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/7sYcN687n5VbaBC53O3ZK0s"
       },
       "reading-journal-book-tracker": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/3cI9AUbjz4R7256bsc3ZK0t"
       },
       "everything-bundle": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/7sY7sMfzPfvLeRS2VG3ZK09"
       },
       "writer-studio-vault": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/00wfZi3R7fvL4de9k43ZK0Y"
       },
       "student-life-os-vault": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/3cI4gAevLerHdNO8g03ZK0Z"
       },
       "wedding-budget-tracker": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/aFa4gA5Zfcjz8tufIs3ZK10"
       },
       "etsy-seller-finance-tracker": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/8x23cw3R70ARbFG3ZK3ZK11"
       },
       "wedding-planner-pack": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/00w7sMbjz2IZ6lmao83ZK12"
       },
       "student-semester-planner": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/3cI00k73jdnD39a0Ny3ZK13"
       },
       "sudoku-puzzles-100": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/00wcN6fzPabr2563ZK3ZK01"
       }
     }
   };
