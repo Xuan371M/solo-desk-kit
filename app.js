@@ -1460,6 +1460,80 @@
         "fileSize": "166 KB"
       },
       {
+        "slug": "short-term-rental-host-tracker",
+        "title": "Short-Term Rental Host Income & Expense Tracker",
+        "subtitle": "An Excel workbook for Airbnb, Vrbo and direct-booking hosts: a reservations ledger, expense log, cleaning and mileage tracker, monthly and per-property profit and loss, and a tax set-aside estimate — all formula-driven.",
+        "price": 12,
+        "category": "spreadsheets",
+        "format": "Excel workbook",
+        "formatLong": "Excel workbook (.xlsx) — 8 sheets, no macros",
+        "bytes": 136176,
+        "cover": "covers/short-term-rental-host-tracker.svg",
+        "coverAlt": "Short-Term Rental Host Income & Expense Tracker cover — Excel workbook, 8 sheets, $12",
+        "accent": "#1f5f8b",
+        "accentSoft": "#d9ebf6",
+        "facts": [
+          "8 sheets",
+          "400-stay reservations log",
+          "Per-property P&L",
+          "2 charts"
+        ],
+        "description": [
+          "Most host spreadsheets make you choose between a booking calendar and a bookkeeping file. This one is both: log each stay, expense and turnover once and the Monthly Summary, Annual Summary, occupancy metrics and Dashboard follow from those entries. It ships with a full year of clearly labelled sample data — 4 fictional properties, 192 stays, 83 expense lines and 100 turnovers — so every total, margin, chart and flag can be seen working before you type a real number.",
+          "The Reservations sheet holds 400 formatted rows with automatic nights, gross total and net payout; Expenses and Turnovers hold 300 rows each with dropdowns for property, category and type; the Properties sheet holds your tracking year, up to 10 properties, monthly mortgage or rent allocation and four tax set-aside rates. The Dashboard shows ten headline cards, a per-property table and two real charts. Standard Excel functions only, no macros or add-ins — and a planning estimate, not tax advice."
+        ],
+        "bestFor": "Airbnb, Vrbo and Booking.com hosts with 1 to 10 properties who want an honest per-property profit picture, a clean deductible expense log and a rough tax set-aside without paying for a property-management suite.",
+        "includes": [
+          "Dashboard — ten key-number cards (gross revenue, expenses, net income, margin, nights, occupancy, ADR, RevPAR, tax set-aside, net after set-aside), a per-property table with TOTAL row and two charts",
+          "Monthly Summary — 12 months plus TOTAL: income by platform (Airbnb, Vrbo, Booking.com, Direct, Other), cleaning fees collected, platform fees, mortgage/rent allocation and nine expense categories",
+          "Reservations — 400 formatted rows with property and platform dropdowns, automatic nights, gross total, platform fees and net payout",
+          "Expenses — 300 rows with category dropdown (Utilities, Supplies, Cleaning, Maintenance, Property taxes, Insurance, Software & marketing, HOA & licensing, Other) and payee notes",
+          "Turnovers — 300 rows for cleaning time, cost, tip, round-trip miles, automatic mileage value at your rate, and stay nights covered",
+          "Annual Summary — annual P&L and operating metrics per property (occupancy, ADR, RevPAR, average length of stay, share of portfolio net) plus a month-by-property grid",
+          "Properties settings sheet — tracking year, up to 10 properties, monthly mortgage or rent entered once, tax set-aside rates and mileage rate",
+          "Instructions sheet with a colour legend, sheet map and calculation notes; sample data for all 12 months of 2026 (fictional, clearly labelled)"
+        ],
+        "deliverables": [
+          "../products-v2/short-term-rental-host-tracker/short-term-rental-host-tracker.xlsx"
+        ],
+        "contentsLabel": "The sheets",
+        "contents": [
+          {
+            "name": "Dashboard",
+            "detail": "Ten key-number cards, a per-property table with a TOTAL row and two charts."
+          },
+          {
+            "name": "Monthly Summary",
+            "detail": "12 months plus TOTAL — income by platform, cleaning fees, nine expense categories, net income and margin."
+          },
+          {
+            "name": "Reservations",
+            "detail": "400 rows: property, platform, guest, check-in/out, nights, gross rent, cleaning fee, platform fees, net payout."
+          },
+          {
+            "name": "Expenses",
+            "detail": "300 rows: date, property, category, payee and amount — a deductible expense log."
+          },
+          {
+            "name": "Turnovers",
+            "detail": "300 rows: cleaning type, minutes, cost, tip, mileage value and stay nights covered."
+          },
+          {
+            "name": "Annual Summary",
+            "detail": "Annual P&L by property, operating metrics (occupancy, ADR, RevPAR) and a month-by-property net income grid."
+          },
+          {
+            "name": "Properties",
+            "detail": "Tracking year, up to 10 properties, mortgage/rent allocation, tax set-aside rates and mileage rate."
+          },
+          {
+            "name": "Instructions",
+            "detail": "Step-by-step guide, colour legend, sheet map and calculation logic."
+          }
+        ],
+        "fileSize": "133 KB"
+      },
+      {
         "slug": "everything-bundle",
         "title": "Everything Bundle",
         "subtitle": "All seven Solo Desk Kit products — every tracker, vault, planner and icon pack — for $29.",
@@ -2105,6 +2179,9 @@
         "checkoutUrl": ""
       },
       "pet-care-planner": {
+        "checkoutUrl": ""
+      },
+      "short-term-rental-host-tracker": {
         "checkoutUrl": ""
       },
       "everything-bundle": {
