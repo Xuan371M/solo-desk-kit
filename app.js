@@ -1534,6 +1534,166 @@
         "fileSize": "133 KB"
       },
       {
+        "slug": "meal-planner-grocery-pack",
+        "title": "Weekly Meal Planner & Grocery List Pack",
+        "subtitle": "An 18-page printable meal planner and grocery list binder — weekly grids, aisle and by-store shopping lists, pantry, freezer and spice checklists, recipe cards, a budget grocery log, lunchbox planner and holiday menu.",
+        "price": 7,
+        "category": "printables",
+        "format": "Printable PDF",
+        "formatLong": "Printable PDF — 18 pages, US Letter (8.5 × 11 in)",
+        "bytes": 210844,
+        "cover": "covers/meal-planner-grocery-pack.svg",
+        "coverAlt": "Weekly Meal Planner & Grocery List Pack cover — printable PDF, 18 pages, $7",
+        "accent": "#5b6b3a",
+        "accentSoft": "#eaf0d2",
+        "facts": [
+          "18 pages",
+          "US Letter",
+          "7-day plan grids",
+          "8 aisle sections"
+        ],
+        "description": [
+          "Deciding what to cook is easier when the week is on paper and the shopping list is already written. The Weekly Meal Planner & Grocery List Pack is an 18-page printable binder that takes you from the weekly plan to the shop to the shelf, with a few pages for the things that quietly drain the food budget — takeaway, wasted leftovers and the “nothing in the cupboard” nights.",
+          "Start with the seven-day meal plan, or use the second weekly grid when the week needs prep notes and a make-ahead plan. Write the shopping list by aisle (eight sections) or by store when you shop in more than one place. Pantry, freezer and spice checklists tell you what you already own before you buy it again, four cut-out recipe cards hold the household favourites, and the budget log, takeaway tracker, lunchbox planner, meal-prep day plan and holiday menu cover the rest of the month. One olive accent on a soft off-white background; print at 100% (“actual size”) on US Letter."
+        ],
+        "bestFor": "Anyone who cooks for a household and is tired of the 5pm “what's for dinner?” question — busy families, couples and shared houses, batch-cookers and meal-preppers, budget-conscious shoppers, and anyone who wants a paper plan on the fridge rather than another app.",
+        "includes": [
+          "Two weekly meal plan grids — a clean 7-day breakfast, lunch, dinner and snack grid, and a second version with prep notes and a prep-ahead plan",
+          "Grocery lists by aisle (eight aisle sections) and by store (two store lists with subtotals, coupons and a before-you-check-out list)",
+          "Pantry, freezer and spice-and-staples checklists so you restock only what is running low",
+          "Four recipe cards (two per page) with ingredients, method and serves / prep / cook / temp fields",
+          "Budget grocery log, monthly meal rotation, takeaway and eating-out tracker",
+          "Kids' lunchbox planner, meal-prep day plan and holiday or guest meal plan"
+        ],
+        "deliverables": [
+          "../products-v2/meal-planner-grocery-pack/meal-planner-grocery-pack.pdf"
+        ],
+        "contentsLabel": "What's inside",
+        "contents": [
+          {
+            "name": "Cover & how to use",
+            "detail": "Three-step guide, a “fill these in first” checklist, short how-to notes and the full contents."
+          },
+          {
+            "name": "Weekly meal plan",
+            "detail": "7-day breakfast, lunch, dinner and snack grid with notes, meals to repeat, recipes to try and leftovers to use first."
+          },
+          {
+            "name": "Weekly plan with prep notes",
+            "detail": "The same 7-day grid plus a prep-notes column, a prep-ahead plan and a “use it up this week” list."
+          },
+          {
+            "name": "Grocery list by aisle",
+            "detail": "Eight aisle sections with common items to tick, dotted lines for extras, and an estimated vs actual spend strip."
+          },
+          {
+            "name": "Grocery list by store",
+            "detail": "Two store lists with subtotals, coupons and offers, a price memory table and a before-you-check-out checklist."
+          },
+          {
+            "name": "Pantry, freezer & spice checklists",
+            "detail": "19-row pantry table, 15-row freezer table with a use-first basket, and tick lists for spices, baking staples and condiments."
+          },
+          {
+            "name": "Recipe cards 01–04",
+            "detail": "Four cut-out cards (two per page) with ingredients, method steps 1–8 and a notes / swaps line."
+          },
+          {
+            "name": "What's in my fridge?",
+            "detail": "Use-it-up table, shelf check, leftover lunch ideas and a match-it-to-a-meal prompt."
+          },
+          {
+            "name": "Budget, rotation & takeaway",
+            "detail": "Monthly grocery budget log, 21-slot meal pool, five-week theme plan and a 12-row takeaway and eating-out tracker."
+          },
+          {
+            "name": "Lunchbox, meal-prep & holiday",
+            "detail": "7-day lunchbox grid and idea banks, prep-day timeline with fridge / freezer / lunchbox cards, and a guest menu by course."
+          }
+        ],
+        "fileSize": "206 KB"
+      },
+      {
+        "slug": "home-inventory-records",
+        "title": "Home Inventory & Warranty Records Pack",
+        "subtitle": "An 18-page printable home inventory binder — reusable room-by-room sheets, a worked example, electronics and valuables, warranties, maintenance, receipts, moving boxes, emergency kit, insurer checklist and annual review.",
+        "price": 8,
+        "category": "printables",
+        "format": "Printable PDF",
+        "formatLong": "Printable PDF — 18 pages, US Letter (8.5 × 11 in)",
+        "bytes": 206204,
+        "cover": "covers/home-inventory-records.svg",
+        "coverAlt": "Home Inventory & Warranty Records Pack cover — printable PDF, 18 pages, $8",
+        "accent": "#3d5a73",
+        "accentSoft": "#dbe7f0",
+        "facts": [
+          "18 pages",
+          "US Letter",
+          "2 reusable room sheets",
+          "Worked example"
+        ],
+        "description": [
+          "Most of us could not say off the top of our heads what model the TV is, when the washing machine was bought, or which folder holds the sofa receipt. The Home Inventory & Warranty Records Pack is an 18-page printable binder that keeps those answers in one calm place — for insurance, for moving, and for the day something breaks while it is still under warranty.",
+          "Walk one room at a time with the reusable 16-row room sheet (pages 03 and 04 are identical, so print one per room); a filled-in fictional example on page 05 shows the level of detail to aim for. Then log electronics and valuables, appliances with warranty end dates, maintenance by season, receipts and documents, moving boxes, the emergency kit and the records an insurer usually asks for. The pack deliberately leaves out passwords, PINs and alarm codes — those belong in a password manager or with your insurer, not in a household binder. One slate blue accent on a soft off-white background; print at 100% (“actual size”) on US Letter."
+        ],
+        "bestFor": "Homeowners and renters who want a clear record of what they own and what is still under warranty — people preparing for (or recovering from) an insurance claim, anyone about to move house, new homeowners setting up a home folder, and anyone who has ever stood in a kitchen at 8am with a broken fridge and no idea where the receipt went.",
+        "includes": [
+          "Two reusable room-by-room inventory sheets (16 rows, eight columns) plus a filled-in worked example",
+          "Electronics and valuables list, and an appliances and warranties log with a “before you claim” checklist",
+          "Seasonal home maintenance schedule, receipts and documents folder log, and a 16-row moving box log",
+          "Emergency kit checklist, safety equipment register and family escape plan",
+          "Records to share with your insurer, annual home review, floor-plan sketch grid, room index and photo log",
+          "Warranty claim and repair tracker, service providers and contacts, and a lined notes page"
+        ],
+        "deliverables": [
+          "../products-v2/home-inventory-records/home-inventory-records.pdf"
+        ],
+        "contentsLabel": "What's inside",
+        "contents": [
+          {
+            "name": "Cover & how to use",
+            "detail": "Three-step guide, a “fill these in first” checklist, short how-to notes and the full contents."
+          },
+          {
+            "name": "Room-by-room inventory (×2 sheets)",
+            "detail": "Two identical 16-row sheets (item, brand/model, serial no., purchase date, retailer, price, warranty ends, photo/note) — print one per room."
+          },
+          {
+            "name": "Worked example",
+            "detail": "A fictional living-room sheet filled in with eight sample rows, plus notes on being specific and photographing the proof."
+          },
+          {
+            "name": "Electronics & valuables",
+            "detail": "15-row device table (make and model, serial no., bought/gifted, price, warranty ends, proof, photo synced) with a photo checklist."
+          },
+          {
+            "name": "Appliances & warranties",
+            "detail": "12-row appliance table with a “before you claim — have these ready” checklist and service history lines."
+          },
+          {
+            "name": "Home maintenance schedule",
+            "detail": "Spring, summer, autumn and winter checklists (eight jobs each, with done/date lines) plus twelve monthly or as-needed jobs."
+          },
+          {
+            "name": "Receipts, moving boxes & room index",
+            "detail": "12-row folder log, 16-row moving box log with packing key, and a 13-row room index and photo log with file-naming examples."
+          },
+          {
+            "name": "Emergency kit & safety equipment",
+            "detail": "12-row equipment register, family escape plan, 22-item emergency kit checklist and a water, food and battery rotation table."
+          },
+          {
+            "name": "Insurer records, annual review & floor plan",
+            "detail": "Policy at a glance, “in the first hour” list, claim checklist in five groups, annual home review and a 12 × 10 floor-plan grid with an 18-slot room key."
+          },
+          {
+            "name": "Warranty claims, contacts & notes",
+            "detail": "13-row fault log with status key, 15 service-provider roles plus utilities, a next-steps checklist and a lined notes page."
+          }
+        ],
+        "fileSize": "201 KB"
+      },
+      {
         "slug": "everything-bundle",
         "title": "Everything Bundle",
         "subtitle": "All seven Solo Desk Kit products — every tracker, vault, planner and icon pack — for $29.",
@@ -2182,6 +2342,12 @@
         "checkoutUrl": ""
       },
       "short-term-rental-host-tracker": {
+        "checkoutUrl": ""
+      },
+      "meal-planner-grocery-pack": {
+        "checkoutUrl": ""
+      },
+      "home-inventory-records": {
         "checkoutUrl": ""
       },
       "everything-bundle": {

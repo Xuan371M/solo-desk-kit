@@ -61,6 +61,12 @@
     "short-term-rental-host-tracker": {
       "checkoutUrl": ""
     },
+    "meal-planner-grocery-pack": {
+      "checkoutUrl": ""
+    },
+    "home-inventory-records": {
+      "checkoutUrl": ""
+    },
     "everything-bundle": {
       "checkoutUrl": ""
     },
