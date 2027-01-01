@@ -1914,6 +1914,169 @@
       "fileSize": "182 KB"
     },
     {
+      "slug": "home-renovation-planner",
+      "title": "Home Renovation & DIY Project Planner",
+      "subtitle": "A 16-page printable renovation planner and project binder — project overview, budget and quote comparison, 12-week timeline, materials list, room measurement grid, paint log, permits, site log, change orders, receipts, punch list and aftercare.",
+      "price": 8,
+      "category": "printables",
+      "format": "Printable PDF",
+      "formatLong": "Printable PDF — 16 pages, US Letter (8.5 × 11 in)",
+      "bytes": 191430,
+      "cover": "covers/home-renovation-planner.svg",
+      "coverAlt": "Home Renovation & DIY Project Planner cover — printable PDF, 16 pages, $8",
+      "accent": "#b4562f",
+      "accentSoft": "#fbe7dc",
+      "facts": [
+        "16 pages",
+        "US Letter",
+        "3 quotes compared",
+        "12-week timeline",
+        "30-snag punch list"
+      ],
+      "description": [
+        "A renovation rarely goes over budget in one big leap. It drifts there through a dozen small decisions: a swap here, a “while you are at it” there, a quote that quietly left out the skip. The Home Renovation & DIY Project Planner is a 16-page printable binder that keeps the whole job on paper — what you are trying to achieve, what it should cost, who is doing which part, and what was agreed along the way.",
+        "Start with the project overview, put three contractor or trade quotes side by side across 13 points — including licence, insurance and references — and set 12 phases on a 12-week timeline. Then run the job from one place: budget against estimated, quoted and actual costs; a 16-row materials list; a 22 × 26 room measurement grid; paint, finishes and fixture logs; permits and inspections; a daily site log; a change-order log; receipts and warranties. Finish with the room-by-room punch list (30 snag entries), aftercare and seasonal checks, and a lessons-learned page. One warm terracotta accent with dark serif headings on a soft cream background; print at 100% (“actual size”) on US Letter."
+      ],
+      "bestFor": "Anyone planning a renovation, remodel or sizeable DIY project in a house, flat or rental: first-time renovators who want to keep a builder accountable, experienced DIYers running several trades, landlords and home flippers keeping a job on budget, and couples or housemates who want the decisions written down in one place. It also suits a smaller job — a kitchen refresh, a bathroom or a single room — because the pages are blank and you fill in only what applies.",
+      "includes": [
+        "Project overview with six room lines, five goals, must-haves vs nice-to-haves, constraints and eight start-up checks",
+        "Budget & cost tracker: a 12-category table (estimated, quoted, actual, difference, paid to date), contingency buffer and six-row payments log",
+        "Contractor & trade quotes comparison: three quotes across 13 points, an eight-point pre-signing checklist and four questions to ask every trade",
+        "12-week timeline with 12 phases, a milestone table with target and actual dates, and dependencies to watch",
+        "16-row materials and shopping list with ordered / received ticks, a 22 × 26 room measurement grid, an 11-row paint log and a permits and inspections log",
+        "Daily site log, change-order log, 14-row receipts and warranty log, a room-by-room punch list and aftercare and seasonal checks",
+        "Notes and lessons learned page — and a planner that works for a full renovation or a single-room DIY project"
+      ],
+      "deliverables": [
+        "../products-v2/home-renovation-planner/home-renovation-planner.pdf"
+      ],
+      "contentsLabel": "What's inside",
+      "contents": [
+        {
+          "name": "Cover & how to use",
+          "detail": "Three-step guide, a “fill these in first” checklist, three short notes on how to run the pack and the full contents."
+        },
+        {
+          "name": "Project overview",
+          "detail": "Project name, property and target dates, six room or area lines, five goals, must-haves vs nice-to-haves, constraints and eight checks to make before you start."
+        },
+        {
+          "name": "Budget & cost tracker",
+          "detail": "Total budget, contingency, a 12-category table (estimated, quoted, actual, difference, paid to date), a contingency buffer and a six-row payments log."
+        },
+        {
+          "name": "Contractor & trade quotes",
+          "detail": "Three quotes side by side across 13 points, an eight-point checklist before you sign, four questions to ask every trade and a decision line."
+        },
+        {
+          "name": "Timeline & milestone planner",
+          "detail": "12 phases across 12 week columns, a milestone table with target date, actual date, owner and done tick, and dependencies to watch."
+        },
+        {
+          "name": "Materials & room measurement",
+          "detail": "A 16-row materials and shopping list with ordered / received ticks, and a 22 × 26 graph-paper sketch grid with a key, fixed features to mark and a four-row measurements table."
+        },
+        {
+          "name": "Paint, fixtures & permits",
+          "detail": "An 11-row paint, stain and wallpaper log, a seven-row fixture log and a permits, inspections and paperwork log with eight named rows plus two blank ones."
+        },
+        {
+          "name": "Daily site log & change orders",
+          "detail": "Seven daily rows (work done, issues or delays, decisions, photos taken), an end-of-day check, and ten numbered change-order rows with cost impact and approval."
+        },
+        {
+          "name": "Receipts, punch list & aftercare",
+          "detail": "A 14-row receipts and warranty log, six room cards with 30 snag entries, and first-month, seasonal and maintenance checks."
+        },
+        {
+          "name": "Notes & lessons learned",
+          "detail": "What you would do differently, what was worth every penny and what was not, suppliers and trades to use again, and advice for your future self."
+        }
+      ],
+      "fileSize": "187 KB"
+    },
+    {
+      "slug": "reading-journal-book-tracker",
+      "title": "Reading Journal & Book Tracker",
+      "subtitle": "A 14-page printable reading journal and book tracker — reading goals, a 17-row books read log, currently reading and to-be-read list, reusable review pages, quotes keeper, series and author tracker, genre BINGO, library loans, recommendations, book club notes and next reads.",
+      "price": 5,
+      "category": "printables",
+      "format": "Printable PDF",
+      "formatLong": "Printable PDF — 14 pages, US Letter (8.5 × 11 in)",
+      "bytes": 182000,
+      "cover": "covers/reading-journal-book-tracker.svg",
+      "coverAlt": "Reading Journal & Book Tracker cover — printable PDF, 14 pages, $5",
+      "accent": "#1f6a73",
+      "accentSoft": "#dff1f2",
+      "facts": [
+        "14 pages",
+        "US Letter",
+        "2 reusable review pages",
+        "25-square genre BINGO",
+        "17-row books log"
+      ],
+      "description": [
+        "Most of what you read slips away within a month. The Reading Journal & Book Tracker is a 14-page printable journal for keeping the parts you want to stay: what you read, what you thought of it, the lines worth remembering, and the titles you keep meaning to pick up next. It is calm, undated and quick to fill in — a title, a rating and one sentence is a complete entry — so the journal takes a minute after you close a book, not an evening at a desk.",
+        "Start with a reading goal and a twelve-month year at a glance, log every finished book on the 17-row books read log, keep cards for the three books you are reading now and a to-be-read list beside it, then reach for a review page whenever a book deserves a proper write-up. Pages 06 and 07 are the same reusable review layout, made to be printed again for every book you want to remember. A quotes keeper, series and author tracker and a 25-square genre BINGO card follow — then library loans, who recommended what, a book club page and a final shortlist with reading resolutions. One deep teal accent with dark serif headings on a soft pale aqua background; print at 100% (“actual size”) on US Letter."
+      ],
+      "bestFor": "Anyone who reads for pleasure and wants a record of it: keen readers who finish dozens of books a year and lose track of what they thought of each one, readers who want to remember the lines that stayed with them, people working through a long series or an author’s backlist, book club members, library borrowers with several loans on the go, and anyone setting a reading goal for the first time.",
+      "includes": [
+        "14 pages: reading goals and year at a glance, a 17-row books read log, currently reading cards and a 12-row to-be-read list",
+        "Two reusable book review pages (pages 06 and 07) — about the book, what you loved and didn’t, favourite quotes and who you’d recommend it to",
+        "Quotes and passages keeper with six cards per page, a series and author tracker and a 25-square genre BINGO card",
+        "Library and borrow tracker with due dates and renewals, and a recommend, lend and borrow list",
+        "Book club notes page and a notes and next reads page with reading resolutions",
+        "Undated pages that work for any year — print the review, quotes and book club pages again as often as you need"
+      ],
+      "deliverables": [
+        "../products-v2/reading-journal-book-tracker/reading-journal-book-tracker.pdf"
+      ],
+      "contentsLabel": "What's inside",
+      "contents": [
+        {
+          "name": "Cover & how to use",
+          "detail": "Title, three-line introduction, a five-step reading thread (read, log, review, rate, share), and a how-to-use page with a “fill these in first” checklist and the full contents."
+        },
+        {
+          "name": "Reading goals & year at a glance",
+          "detail": "Year, books and pages to read, minutes a day, a “my reading goal” card, five reading challenge lines and a 12-month table with favourite book and notes."
+        },
+        {
+          "name": "Books read log",
+          "detail": "17 numbered rows for title, author, genre, format, started, finished, pages and rating, with a “reading in numbers” summary strip."
+        },
+        {
+          "name": "Currently reading & to-be-read",
+          "detail": "Three current read cards with ten-segment progress bars and a 12-row TBR list with genre or mood, why you want to read it and where from."
+        },
+        {
+          "name": "Book review (×2 reusable pages)",
+          "detail": "Pages 06 and 07 are the same layout: book card, five-dot rating, spoiler-free summary, what you loved and didn’t, three quote lines with page numbers and who to recommend it to."
+        },
+        {
+          "name": "Quotes & passages keeper",
+          "detail": "Six quote cards per page (book and author, four writing lines, page number, why you kept it)."
+        },
+        {
+          "name": "Series & author tracker",
+          "detail": "A seven-row series table, a six-row authors-to-explore table and cards for series to start and authors who were not for you."
+        },
+        {
+          "name": "Genre reading challenge",
+          "detail": "A 25-square BINGO grid of genres and prompts with tick boxes, how-to-play notes and lines for books to fill the squares."
+        },
+        {
+          "name": "Library, lend & borrow",
+          "detail": "An 11-row library loan table with due dates and renewals, holds lines, and lists of recommendations given, books lent out and books borrowed."
+        },
+        {
+          "name": "Book club, notes & next reads",
+          "detail": "Group details, a book-club pick card with questions and takeaways, a five-line next-reads shortlist and reading resolutions."
+        }
+      ],
+      "fileSize": "178 KB"
+    },
+    {
       "slug": "everything-bundle",
       "title": "Everything Bundle",
       "subtitle": "All seven Solo Desk Kit products — every tracker, vault, planner and icon pack — for $29.",
