@@ -1677,6 +1677,80 @@
       "fileSize": "201 KB"
     },
     {
+      "slug": "teacher-gradebook-tracker",
+      "title": "Teacher Gradebook & Attendance Tracker",
+      "subtitle": "An Excel gradebook for teachers: 30 students, 12 assignments, weighted categories and automatic letter grades, a monthly attendance grid, a missing-work tracker, parent-contact log and a one-page term dashboard with charts.",
+      "price": 10,
+      "category": "spreadsheets",
+      "format": "Excel workbook",
+      "formatLong": "Excel workbook (.xlsx) — 7 sheets, no macros",
+      "bytes": 71290,
+      "cover": "covers/teacher-gradebook-tracker.svg",
+      "coverAlt": "Teacher Gradebook & Attendance Tracker cover — Excel workbook, 7 sheets, $10",
+      "accent": "#3b3a7a",
+      "accentSoft": "#e3e1fb",
+      "facts": [
+        "7 sheets",
+        "30 students × 12 assignments",
+        "Monthly attendance grid",
+        "2 charts"
+      ],
+      "description": [
+        "Gradebooks live in a dozen places: a paper mark book, a printed attendance roll, sticky notes about missing homework, and an inbox of parent emails. This workbook puts them on one linked set of sheets. Enter names once on the roster, type scores and attendance marks into the white and gold cells, and the term percentage, letter grade, class averages, missing-work flags and dashboard all follow from those entries.",
+        "It arrives with a complete fictional sample class — 30 invented students, 12 assignments worth 525 points, a term of scores with 11 deliberate blanks, a month of attendance, 14 missing-work rows and 12 parent-contact entries — so every total, letter grade, flag and chart can be seen working before you type a real name. Grades weights are editable and re-balance if a category is empty; attendance is a one-month calendar grid (P / A / L / E dropdowns) with per-student rates; Missing Work and Parent Contacts are 50-row logs with dropdowns and overdue flags; the Dashboard shows ten key-number cards, a grade distribution, an assignment table and two real charts. Standard Excel functions only — and it is one workbook for one class, not a school-wide system."
+      ],
+      "bestFor": "Secondary teachers who grade by points and weighted categories, homeroom or advisory teachers who need one class list with contacts, seat numbers and a monthly attendance sheet, tutors and homeschool co-ops teaching up to 30 students, and anyone moving off paper mark books who wants a familiar grid that does its own totals.",
+      "includes": [
+        "Dashboard — ten headline cards (class average, highest and lowest term %, passing rate, watch list, attendance rate, absences, missing not submitted, contacts logged, assignments), grade distribution A–F, category averages vs targets, a 12-row assignment table with flags and two charts",
+        "Grades — 30 students × 12 assignments with automatic earned and possible totals, four category percentages, weighted term %, letter grade, per-assignment class average / high / low, editable weights with a 100% check and an editable F/D/C/B/A scale",
+        "Attendance — a one-month calendar grid: pick any month in one cell, 31 day columns, weekday codes, greyed weekends, P/A/L/E dropdowns, absences per day and per-student present / absent / late / excused and rate",
+        "Missing Work — five count cards and a 50-row log: student and assignment dropdowns, assigned / due / submitted dates, automatic days late, OVERDUE flag and status",
+        "Roster & Seating — 30 student rows (ID, name, period, guardian, contact, notes, seat number) plus a seating chart for seats 1–30 that rearranges itself and flags duplicate seats",
+        "Parent Contacts — five count cards and a 50-row log of emails, calls, texts and meetings with follow-up needed, follow-up date and Done?, plus amber/red overdue flags",
+        "Instructions — a one-page guide: five-minute set-up, colour legend, what each sheet feeds, the rules built into the formulas and notes on starting a fresh term",
+        "Sample data — 30 fictional students (example.com emails, 555-01xx numbers), 12 assignments, 349 scores, 660 attendance marks, 14 missing-work rows and 12 parent-contact rows, clearly labelled"
+      ],
+      "deliverables": [
+        "../products-v2/teacher-gradebook-tracker/teacher-gradebook-tracker.xlsx"
+      ],
+      "contentsLabel": "The sheets",
+      "contents": [
+        {
+          "name": "Dashboard",
+          "detail": "Ten key-number cards, grade distribution A–F, category averages vs targets, assignment table with RETEACH / WATCH / ON TRACK / STRENGTH flags and two charts."
+        },
+        {
+          "name": "Grades",
+          "detail": "30 students × 12 assignments: scores, category percentages, weighted term %, letter grade, class average / high / low, editable weights and letter scale."
+        },
+        {
+          "name": "Attendance",
+          "detail": "One-month calendar grid with a month cell, 31 days, weekday codes, P/A/L/E dropdowns and per-student and class attendance rates."
+        },
+        {
+          "name": "Missing Work",
+          "detail": "50-row log with dropdowns, days late, OVERDUE flag and five status count cards."
+        },
+        {
+          "name": "Roster & Seating",
+          "detail": "30 student rows with guardian, contact and seat number, plus a self-arranging seating chart for seats 1–30."
+        },
+        {
+          "name": "Parent Contacts",
+          "detail": "50-row log of emails, calls, texts and meetings with follow-up dates, Done? and overdue flags."
+        },
+        {
+          "name": "Instructions",
+          "detail": "Five-minute set-up, colour legend, sheet map, formula rules and notes on reusing the workbook for a new class."
+        },
+        {
+          "name": "Sample data",
+          "detail": "30 fictional students, 12 assignments (525 points), 349 scores, 660 attendance marks, 14 missing-work and 12 parent-contact rows."
+        }
+      ],
+      "fileSize": "70 KB"
+    },
+    {
       "slug": "everything-bundle",
       "title": "Everything Bundle",
       "subtitle": "All seven Solo Desk Kit products — every tracker, vault, planner and icon pack — for $29.",
