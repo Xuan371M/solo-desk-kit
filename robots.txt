@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /downloads/
+Sitemap: https://xuan371m.github.io/solo-desk-kit/sitemap.xml
